@@ -1,95 +1,222 @@
 {
  "_how_it_works": "Suggestions only. Each candidate has one strong signal or two different supporting signals from the show's official page or listings. An editor checks the evidence links, rewrites suggestedWhy as a specific one-line tip, and copies approved shows into hot.json (link, date, why, evidence, checked). Nothing here appears on the site by itself.",
- "generated": "2026-11-24",
+ "generated": "2026-11-30",
  "window": [
-  "2026-11-24",
-  "2026-12-23"
+  "2026-11-30",
+  "2026-12-29"
  ],
- "fetches": 135,
+ "fetches": 126,
  "candidates": [
   {
-   "link": "https://www.valleybarphx.com/tm-event/quinn-ayres-album-release-show-with-mo-maduro-mario-why-ms-moody/",
-   "date": "2026-11-27",
-   "title": "Quinn Ayres Album Release Show With Mo Maduro / Mario Why / Ms. Moody",
+   "link": "https://www.desertdiamondarena.com/event/rush/51/",
+   "date": "2026-12-01",
+   "title": "Rush",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "multi_night_big",
+     "strength": "strong",
+     "label": "Multi-night run in a big room",
+     "source": "https://www.desertdiamondarena.com/event/rush/51/",
+     "quote": "Dates at this venue: 2026-12-01, 2026-12-03"
+    },
+    {
+     "kind": "headliner_scale",
+     "strength": "supporting",
+     "label": "Arena/amphitheater headliner",
+     "source": "https://www.desertdiamondarena.com/event/rush/51/",
+     "quote": "Headlining Desert Diamond Arena (Glendale) — editor to confirm it's the artist's own tour"
+    }
+   ],
+   "evidence": [
+    "https://www.desertdiamondarena.com/event/rush/51/"
+   ],
+   "suggestedWhy": "Rush needed more than one night at Desert Diamond Arena; pick your date before both go.",
+   "checked": "2026-11-30",
+   "approved": false
+  },
+  {
+   "link": "https://www.desertdiamondarena.com/event/rush/52/",
+   "date": "2026-12-03",
+   "title": "Rush (night 2)",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "multi_night_big",
+     "strength": "strong",
+     "label": "Multi-night run in a big room",
+     "source": "https://www.desertdiamondarena.com/event/rush/52/",
+     "quote": "Dates at this venue: 2026-12-01, 2026-12-03"
+    },
+    {
+     "kind": "headliner_scale",
+     "strength": "supporting",
+     "label": "Arena/amphitheater headliner",
+     "source": "https://www.desertdiamondarena.com/event/rush/52/",
+     "quote": "Headlining Desert Diamond Arena (Glendale) — editor to confirm it's the artist's own tour"
+    }
+   ],
+   "evidence": [
+    "https://www.desertdiamondarena.com/event/rush/52/"
+   ],
+   "suggestedWhy": "Rush needed more than one night at Desert Diamond Arena; pick your date before both go.",
+   "checked": "2026-11-30",
+   "approved": true
+  },
+  {
+   "link": "https://link.dice.fm/ife7a3c852a3",
+   "date": "2026-12-03",
+   "title": "Devin Daniels & Julien Knowles Quartet | Now Then",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "breakout",
+     "strength": "strong",
+     "label": "Breakout momentum",
+     "quote": "6:30pm & 8:30pm Shows) Welcome rising stars on the Los Angeles jazz scene Devin Daniels and Julien Knowles back to The Century",
+     "source": "https://dice.fm/event/vvpppd-devin-daniels-julien-knowles-quartet-now-then-3rd-dec-the-century-room-tucson-tickets?_branch_match_id=1656138509173407602&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9MSzVPNE62MDVKNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBJabO8OwAAAA%3D%3D"
+    }
+   ],
+   "evidence": [
+    "https://dice.fm/event/vvpppd-devin-daniels-julien-knowles-quartet-now-then-3rd-dec-the-century-room-tucson-tickets?_branch_match_id=1656138509173407602&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9MSzVPNE62MDVKNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBJabO8OwAAAA%3D%3D"
+   ],
+   "suggestedWhy": "Devin Daniels & Julien Knowles Quartet is mid-breakout (6:30pm & 8:30pm Shows) Welcome rising stars on the Los Angeles jazz scene Devin Daniels and Julien Knowles bac) -- catch them in this room while you still can.",
+   "checked": "2026-11-30",
+   "approved": false
+  },
+  {
+   "link": "https://link.dice.fm/Q6cad4abab97",
+   "date": "2026-12-06",
+   "title": "Archer Oh",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "rare_stop",
+     "strength": "strong",
+     "label": "Rare or returning Arizona stop",
+     "quote": "barked on two national tours supporting The Red Pears, and closed out the year with their first headline tour, including 3 consecutive sold out headline shows at The Paramount, Constellation Room, an",
+     "source": "https://dice.fm/event/bbqe5v-archer-oh-6th-dec-club-congress-tucson-tickets?_branch_match_id=1656139027513936475&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q80S05MMUlMSkyyNLevK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDWXqFnOwAAAA%3D%3D"
+    }
+   ],
+   "evidence": [
+    "https://dice.fm/event/bbqe5v-archer-oh-6th-dec-club-congress-tucson-tickets?_branch_match_id=1656139027513936475&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q80S05MMUlMSkyyNLevK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDWXqFnOwAAAA%3D%3D"
+   ],
+   "suggestedWhy": "Archer Oh doesn't come through Arizona often — barked on two national tours supporting The Red Pears, and closed out the year with their first headline tour,.",
+   "checked": "2026-11-30",
+   "approved": false
+  },
+  {
+   "link": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
+   "date": "2026-12-09",
+   "title": "Gracie Abrams w/ Rachel Chinouriri (2 nights)",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "multi_night_big",
+     "strength": "strong",
+     "label": "Multi-night run in a big room",
+     "source": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
+     "quote": "Dates at this venue: 2026-12-09, 2026-12-10"
+    },
+    {
+     "kind": "headliner_scale",
+     "strength": "supporting",
+     "label": "Arena/amphitheater headliner",
+     "source": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
+     "quote": "Headlining Desert Diamond Arena (Glendale) — editor to confirm it's the artist's own tour"
+    }
+   ],
+   "evidence": [
+    "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10"
+   ],
+   "suggestedWhy": "Gracie Abrams needed more than one night at Desert Diamond Arena; pick your date before both go.",
+   "checked": "2026-11-30",
+   "approved": true
+  },
+  {
+   "link": "https://link.dice.fm/q7675352ac23",
+   "date": "2026-12-10",
+   "title": "Liz & Ella Wish you a Swinging Christmas!",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "added_by_demand",
+     "strength": "strong",
+     "label": "Added date or show because of demand",
+     "quote": "16+) Back by Popular Demand, A Celebration of Ella's Classic Christmas Album...Plus a Few Holiday Surp",
+     "source": "https://dice.fm/event/bbqxpx-liz-ella-wish-you-a-swinging-christmas-10th-dec-the-century-room-tucson-tickets?_branch_match_id=1656139227597931008&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S80NzM3NTY1Skw2MravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBwEKCtOwAAAA%3D%3D"
+    }
+   ],
+   "evidence": [
+    "https://dice.fm/event/bbqxpx-liz-ella-wish-you-a-swinging-christmas-10th-dec-the-century-room-tucson-tickets?_branch_match_id=1656139227597931008&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S80NzM3NTY1Skw2MravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBwEKCtOwAAAA%3D%3D"
+   ],
+   "suggestedWhy": "The Century Room added another date for Liz & Ella Wish you a Swinging Christmas! because the first one moved fast — this is the one to grab.",
+   "checked": "2026-11-30",
+   "approved": false
+  },
+  {
+   "link": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
+   "date": "2026-12-10",
+   "title": "Gracie Abrams with Rachel Chinouriri",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "strength": "strong",
+   "signals": [
+    {
+     "kind": "multi_night_big",
+     "strength": "strong",
+     "label": "Multi-night run in a big room",
+     "source": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
+     "quote": "Dates at this venue: 2026-12-09, 2026-12-10"
+    },
+    {
+     "kind": "headliner_scale",
+     "strength": "supporting",
+     "label": "Arena/amphitheater headliner",
+     "source": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
+     "quote": "Headlining Desert Diamond Arena (Glendale) — editor to confirm it's the artist's own tour"
+    }
+   ],
+   "evidence": [
+    "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515"
+   ],
+   "suggestedWhy": "Gracie Abrams needed more than one night at Desert Diamond Arena; pick your date before both go.",
+   "checked": "2026-11-30",
+   "approved": true
+  },
+  {
+   "link": "https://www.valleybarphx.com/tm-event/bryan-andrews/",
+   "date": "2026-12-15",
+   "title": "Bryan Andrews",
    "venue": "Valley Bar",
    "city": "Phoenix",
    "strength": "strong",
    "signals": [
     {
-     "kind": "release_show",
+     "kind": "breakout",
      "strength": "strong",
-     "label": "Release or homecoming show",
-     "quote": "Quinn Ayres Album Release Show With Mo Maduro / Mario Why / Ms. Moody",
-     "source": "https://www.valleybarphx.com/tm-event/quinn-ayres-album-release-show-with-mo-maduro-mario-why-ms-moody/"
+     "label": "Breakout momentum",
+     "quote": "g recognition from Rolling Stone, Billboard, NBC News, Don Lemon, MusicRow, and more. His breakout track \"The Older I Get\" topped Billboard's Country Digital Song Sales, Digital Song Sales",
+     "source": "https://www.valleybarphx.com/tm-event/bryan-andrews/"
     }
    ],
    "evidence": [
-    "https://www.valleybarphx.com/tm-event/quinn-ayres-album-release-show-with-mo-maduro-mario-why-ms-moody/"
+    "https://www.valleybarphx.com/tm-event/bryan-andrews/"
    ],
-   "suggestedWhy": "Quinn Ayres Album Release Show With Mo Maduro / Mario Why / Ms. Moody is celebrating a new release on stage — Quinn Ayres Album Release Show With Mo Maduro / Mario Why / Ms. Moody.",
-   "checked": "2026-11-24",
-   "approved": false
-  },
-  {
-   "link": "https://www.songkick.com/concerts/43442315-brian-bromberg-at-century-room",
-   "date": "2026-11-27",
-   "title": "Brian Bromberg",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "strength": "two supporting",
-   "signals": [
-    {
-     "kind": "release_news",
-     "strength": "supporting",
-     "label": "New release or award news",
-     "quote": "rate Me Home, showcasing his ability to blend jazz, R&B, and Latin rhythms. With numerous chart-topping albums, Bromberg remains a dynamic force in jazz, continually pushing musical boundaries",
-     "source": "https://dice.fm/event/92nve6-brian-bromberg-classic-jazz-quintet-27th-nov-the-century-room-tucson-tickets?_branch_match_id=1653893235874711705&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9LtTRNMjRMskw1SLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBgs78LOwAAAA%3D%3D"
-    },
-    {
-     "kind": "multi_night",
-     "strength": "supporting",
-     "label": "Multi-night run",
-     "source": "https://www.songkick.com/concerts/43442315-brian-bromberg-at-century-room",
-     "quote": "Dates at this venue: 2026-11-27, 2026-11-28"
-    }
-   ],
-   "evidence": [
-    "https://dice.fm/event/92nve6-brian-bromberg-classic-jazz-quintet-27th-nov-the-century-room-tucson-tickets?_branch_match_id=1653893235874711705&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9LtTRNMjRMskw1SLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBgs78LOwAAAA%3D%3D",
-    "https://www.songkick.com/concerts/43442315-brian-bromberg-at-century-room"
-   ],
-   "suggestedWhy": "Brian Bromberg at The Century Room: rate Me Home, showcasing his ability to blend jazz, R&B, and Latin rhythms. With numerous chart-topping albums.",
-   "checked": "2026-11-24",
-   "approved": false
-  },
-  {
-   "link": "https://www.songkick.com/concerts/43442318-brian-bromberg-at-century-room",
-   "date": "2026-11-28",
-   "title": "Brian Bromberg",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "strength": "two supporting",
-   "signals": [
-    {
-     "kind": "release_news",
-     "strength": "supporting",
-     "label": "New release or award news",
-     "quote": "rate Me Home, showcasing his ability to blend jazz, R&B, and Latin rhythms. With numerous chart-topping albums, Bromberg remains a dynamic force in jazz, continually pushing musical boundaries",
-     "source": "https://dice.fm/event/q2d32y-brian-bromberg-classic-jazz-quintet-28th-nov-the-century-room-tucson-tickets?_branch_match_id=1653893410097143470&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdNSrUwSTFMNjaxTLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAOe%2BeAOwAAAA%3D%3D"
-    },
-    {
-     "kind": "multi_night",
-     "strength": "supporting",
-     "label": "Multi-night run",
-     "source": "https://www.songkick.com/concerts/43442318-brian-bromberg-at-century-room",
-     "quote": "Dates at this venue: 2026-11-27, 2026-11-28"
-    }
-   ],
-   "evidence": [
-    "https://dice.fm/event/q2d32y-brian-bromberg-classic-jazz-quintet-28th-nov-the-century-room-tucson-tickets?_branch_match_id=1653893410097143470&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdNSrUwSTFMNjaxTLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAOe%2BeAOwAAAA%3D%3D",
-    "https://www.songkick.com/concerts/43442318-brian-bromberg-at-century-room"
-   ],
-   "suggestedWhy": "Brian Bromberg at The Century Room: rate Me Home, showcasing his ability to blend jazz, R&B, and Latin rhythms. With numerous chart-topping albums.",
-   "checked": "2026-11-24",
+   "suggestedWhy": "Bryan Andrews is mid-breakout (g recognition from Rolling Stone, Billboard, NBC News, Don Lemon, MusicRow, and more. His breakout track \"The ) -- catch them in this room while you still can.",
+   "checked": "2026-11-30",
    "approved": false
   },
   {
@@ -119,7 +246,7 @@
     "https://mim.org/events/david-benoit-dec-15-2026/2026-12-16/"
    ],
    "suggestedWhy": "David Benoit at MIM Music Theater: di brings the joy and fun of A Charlie Brown Christmas to the audience. For four decades, Grammy-nominated pia.",
-   "checked": "2026-11-24",
+   "checked": "2026-11-30",
    "approved": false
   }
  ]

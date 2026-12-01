@@ -1,321 +1,6 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "events": [
-  {
-   "date": "2026-11-29",
-   "title": "Adam Hawley",
-   "venue": "La Rosa - Tucson",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "Jazz / Blues",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/adam-hawley-tickets/tucson-arizona-la-rosa-tucson-2026-11-29-4-pm/concert/18736135",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Ashley McBryde",
-   "venue": "Fox Tucson Theatre",
-   "city": "Tucson",
-   "genre": "country",
-   "sub": "Country / Folk",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/ashley-mcbryde-tickets/tucson-arizona-fox-tucson-theatre-2026-11-29-7-pm/concert/18703360",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Austin Ford Sextet",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/pb431069413c",
-   "details": {
-    "url": "https://dice.fm/event/yoq89a-austin-fordnoah-myers-quintet-29th-nov-the-century-room-tucson-tickets?_branch_match_id=1655805951605160874&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9IMjE2NDCzNDE0TravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDeo%2FGMOwAAAA%3D%3D",
-    "official": true,
-    "listed": "4:30 PM",
-    "price": {
-     "min": 20.0,
-     "text": "$20–30",
-     "fees": "+ fees"
-    },
-    "ages": "16+",
-    "minAge": 16,
-    "about": "a new York City-based guitarist",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00",
-    "goIf": "Go if you want to catch a new York City-based guitarist — it's the earliest start in Tucson on Sunday."
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Cuadro Flamenco",
-   "venue": "La Rosa - Tucson",
-   "city": "Tucson",
-   "genre": "world",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/cuadro-flamenco-tickets/tucson-arizona-la-rosa-tucson-2026-11-29-4-pm/concert/18835116",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Edmar Castañeda",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "jazz",
-   "sub": "Jazz",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/edmar-castaneda/",
-   "details": {
-    "url": "https://mim.org/events/edmar-castaneda/",
-    "official": true,
-    "listed": "7:00 PM",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00",
-    "goIf": "Go if you're in the mood for jazz — it's the only jazz show in Phoenix on Sunday."
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Emma Ruth Rundle – These Killing Times",
-   "venue": "Crescent Ballroom",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "7:00 PM",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Crescent Ballroom",
-   "link": "https://www.crescentphx.com/tm-event/emma-ruth-rundle-these-killing-times/",
-   "confirmed": {
-    "doors": "6:00 PM",
-    "show": "7:00 PM",
-    "price": "$25–27 (+ fees)",
-    "ages": "16+",
-    "checked": "2026-11-23",
-    "source": "https://www.crescentphx.com/tm-event/emma-ruth-rundle-these-killing-times/"
-   },
-   "details": {
-    "url": "https://www.crescentphx.com/tm-event/emma-ruth-rundle-these-killing-times/",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "7:00 PM",
-    "price": {
-     "min": 25.0,
-     "text": "$25–27",
-     "fees": "+ fees"
-    },
-    "ages": "16+",
-    "minAge": 16,
-    "lineup": [
-     {
-      "name": "Emma Ruth Rundle"
-     },
-     {
-      "name": "Cinder Well",
-      "about": "a musical project"
-     }
-    ],
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Jacob Eary Quartet Plays The Music Of Ornette Coleman",
-   "venue": "Valley Bar",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "7:00 PM",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/jacob-eary-quartet-plays-the-music-of-ornette-coleman/",
-   "details": {
-    "url": "https://www.valleybarphx.com/tm-event/jacob-eary-quartet-plays-the-music-of-ornette-coleman/",
-    "official": true,
-    "listed": "9:00 PM",
-    "free": {
-     "condition": ""
-    },
-    "ages": "21+",
-    "minAge": 21,
-    "lineup": [
-     {
-      "name": "Jacob Eary Trio"
-     }
-    ],
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Jest",
-   "venue": "Plaza Stage",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Plaza Stage",
-   "link": "https://link.dice.fm/of26748eea4b",
-   "details": {
-    "url": "https://dice.fm/event/vvpkdv-jest-29th-nov-hotel-congress-plaza-tucson-tickets?_branch_match_id=1655805968375169779&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9PMzIzN7FITU00SbKvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCuFgaxOwAAAA%3D%3D",
-    "official": true,
-    "doors": "7:00 PM",
-    "show": "7:30 PM",
-    "price": {
-     "min": 10.0,
-     "text": "$10 adv · $12 door",
-     "fees": "+ fees"
-    },
-    "ages": "All ages",
-    "minAge": 0,
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Mannheim Steamroller Christmas",
-   "venue": "Mesa Arts Center - Ikeda Theater",
-   "city": "Mesa",
-   "genre": "rock",
-   "sub": "Alternative",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/mannheim-steamroller-christmas-tickets/mesa-arizona-mesa-arts-center-ikeda-theater-2026-11-29-2-pm/concert/18392255",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "N8NoFace & Ho99o9 w/ Slay Squad",
-   "venue": "The Rebel Lounge",
-   "city": "Phoenix",
-   "genre": "hiphop",
-   "sub": "Punk Rap",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43312506-n8noface-at-rebel-lounge",
-   "details": {
-    "url": "https://www.songkick.com/concerts/43312506-n8noface-at-rebel-lounge",
-    "official": false,
-    "listed": "8:00 PM",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Suga Free",
-   "venue": "Walter Studios",
-   "city": "Phoenix",
-   "genre": "hiphop",
-   "sub": "Hip-hop / Rap",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/suga-free-tickets/phoenix-arizona-walter-studios-2026-11-29-2-pm/concert/18826209",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Summer of Love",
-   "venue": "Rhythm Room",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "'60s Tribute",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Phoenix New Times",
-   "link": "https://rhythmroom.com",
-   "details": {
-    "tried": "2026-11-29T21:32-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "We 3 (Jazz & More)",
-   "venue": "Westside Blues & Jazz",
-   "city": "Glendale",
-   "genre": "jazz",
-   "sub": "Vocal Jazz",
-   "scale": "club",
-   "price": "See listing (2-drink min)",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2080988?date=2026-11-29",
-   "details": {
-    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2080988?date=2026-11-29",
-    "official": true,
-    "doors": "2:00 PM",
-    "show": "3:00 PM",
-    "price": {
-     "min": 22.5,
-     "text": "$22.50"
-    },
-    "note": "two-drink minimum",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T21:32-07:00",
-    "goIf": "Go if you're in the mood for vocal jazz. Doors are at 2, but the show starts at 3."
-   }
-  },
   {
    "date": "2026-11-30",
    "title": "Bonnie “Prince” Billy",
@@ -333,8 +18,12 @@
     "url": "https://mim.org/events/bonnie-prince-billy-nov-30-2026/",
     "official": true,
     "listed": "7:00 PM",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00",
+    "price": {
+     "min": 38.5,
+     "text": "$38.50–49.50"
+    },
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
     "goIf": "Go if you're in the mood for singer-songwriter — it's the only folk and Americana show in Phoenix on Monday."
    }
   },
@@ -352,7 +41,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/x79b20ffed6d",
    "details": {
-    "url": "https://dice.fm/event/eo95l6-century-jazz-orchestra-feat-austin-ford-30th-nov-the-century-room-tucson-tickets?_branch_match_id=1655687500644743164&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a8wt0wyMkhLS00xS7GvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDTaE2jOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/eo95l6-century-jazz-orchestra-feat-austin-ford-30th-nov-the-century-room-tucson-tickets?_branch_match_id=1656138312166319930&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a8wt0wyMkhLS00xS7GvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDTaE2jOwAAAA%3D%3D",
     "official": true,
     "listed": "8:00 PM",
     "price": {
@@ -363,8 +52,8 @@
     "ages": "16+",
     "minAge": 16,
     "about": "a project of the",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00",
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
     "goIf": "Go if you want to catch a project of the — it's the only jazz show in Tucson on Monday."
    }
   },
@@ -382,7 +71,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/Ub73af45a489",
    "details": {
-    "url": "https://dice.fm/event/5woyby-steven-blacks-burnout-turnout-30th-nov-club-congress-tucson-tickets?_branch_match_id=1655687518105855867&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9NMjdOTDMxTTSxsLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAn3YeKOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/5woyby-steven-blacks-burnout-turnout-30th-nov-club-congress-tucson-tickets?_branch_match_id=1656138332999639408&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9NMjdOTDMxTTSxsLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAn3YeKOwAAAA%3D%3D",
     "official": true,
     "doors": "7:00 PM",
     "show": "8:00 PM",
@@ -393,8 +82,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00"
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00"
    }
   },
   {
@@ -411,7 +100,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/the-music-of-hey-arnold-live-phoenix-arizona-11-30-2026/event/19006511F350CB6F",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "page unavailable"
    }
   },
@@ -429,7 +118,7 @@
    "source": "KTAR",
    "link": "https://mortgagematchupcenter.com/events/the-neighbourhood/",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -447,7 +136,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-residents-tickets/tucson-arizona-la-rosa-tucson-2026-11-30-7-30-pm/concert/18736137",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -463,7 +152,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/bonnie-prince-billy-tickets/tucson-arizona-la-rosa-tucson-2026-12-01-7-pm/concert/18736139"
+   "link": "https://seatgeek.com/bonnie-prince-billy-tickets/tucson-arizona-la-rosa-tucson-2026-12-01-7-pm/concert/18736139",
+   "details": {
+    "tried": "2026-11-30T19:32-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-01",
@@ -477,7 +170,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/phat-cat-swinger-tickets/tucson-arizona-fox-tucson-theatre-2026-12-01-7-30-pm/concert/18735236"
+   "link": "https://seatgeek.com/phat-cat-swinger-tickets/tucson-arizona-fox-tucson-theatre-2026-12-01-7-30-pm/concert/18735236",
+   "details": {
+    "tried": "2026-11-30T19:32-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-01",
@@ -491,7 +188,31 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom"
+   "link": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom",
+   "details": {
+    "url": "https://www.crescentphx.com/tm-event/ripe/",
+    "official": true,
+    "doors": "6:30 PM",
+    "show": "7:30 PM",
+    "price": {
+     "min": 25.0,
+     "text": "$25 adv · $30 door",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "lineup": [
+     {
+      "name": "Ripe"
+     },
+     {
+      "name": "Kaleidoscope Kid"
+     }
+    ],
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
+    "goIf": "Go if you're in the mood for indie pop-rock. Kaleidoscope Kid is on the bill too."
+   }
   },
   {
    "date": "2026-12-01",
@@ -505,7 +226,14 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "KTAR",
-   "link": "https://www.desertdiamondarena.com/event/rush/51/"
+   "link": "https://www.desertdiamondarena.com/event/rush/51/",
+   "details": {
+    "url": "https://www.desertdiamondarena.com/event/rush/51/",
+    "official": true,
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
+    "goIf": "Go if you're in the mood for prog rock."
+   }
   },
   {
    "date": "2026-12-02",
@@ -617,6 +345,20 @@
    "cta": "Event Info",
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43458775-one-way-sky-at-rebel-lounge"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Popular Underdog // Post Suns Game In The Rose Room",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room/"
   },
   {
    "date": "2026-12-02",
@@ -828,8 +570,8 @@
    "details": {
     "url": "https://www.desertdiamondarena.com/event/rush/52/",
     "official": true,
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00",
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
     "goIf": "Go if you're in the mood for prog rock."
    }
   },
@@ -1770,6 +1512,20 @@
    "link": "https://seatgeek.com/udit-narayan-tickets/phoenix-arizona-arizona-financial-theatre-2026-12-06-6-30-pm/concert/18669556"
   },
   {
+   "date": "2026-12-06",
+   "title": "Valleyoke! Hosted By Corey Gomez",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/valleyoke-hosted-by-corey-gomez/"
+  },
+  {
    "date": "2026-12-07",
    "title": "102.5 KNIX Hometown Holiday feat. Lauren Alaina",
    "venue": "Celebrity Theatre - Phoenix",
@@ -2035,7 +1791,7 @@
    "source": "KTAR",
    "link": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "page unavailable"
    }
   },
@@ -2053,7 +1809,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/hudson-westbrook-tickets/tempe-arizona-mullett-arena-2026-12-09-7-pm/concert/18370892",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -2197,7 +1953,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -2344,8 +2100,8 @@
     "url": "https://www.songkick.com/concerts/43464114-format-at-nile-theater",
     "official": false,
     "listed": "7:30 PM",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00"
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00"
    }
   },
   {
@@ -2686,8 +2442,8 @@
     "url": "https://www.songkick.com/concerts/43464118-format-at-nile-theater",
     "official": false,
     "listed": "7:30 PM",
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00"
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00"
    }
   },
   {
@@ -2706,8 +2462,8 @@
    "details": {
     "url": "https://www.desertdiamondarena.com/event/alt-az-93-3-presents%3a-ugly-sweater-holiday-party-with-sublime-slightly-stoopid-and-codefendants/108/",
     "official": true,
-    "checked": "2026-11-29",
-    "tried": "2026-11-29T13:41-07:00",
+    "checked": "2026-11-30",
+    "tried": "2026-11-30T19:32-07:00",
     "goIf": "Go if you want a holiday show of reggae rock."
    }
   },
@@ -4430,7 +4186,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/president-gator-25th-anniversary-show-miniature-phoenix-arizona-12-19-2026/event/190064FD00FDC9DF",
    "details": {
-    "tried": "2026-11-29T13:41-07:00",
+    "tried": "2026-11-30T19:32-07:00",
     "note": "page unavailable"
    }
   },
@@ -4740,6 +4496,34 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/nathan-pacheco-tickets/gilbert-arizona-higley-center-for-the-performing-arts-2026-12-23-7-30-pm/concert/18850134"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "New Misphoria 4th Annual Holiday Show!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/R9475df4dbe6"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Popular Underdog // Post Suns Game In The Rose Room",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/"
   },
   {
    "date": "2026-12-23",
@@ -5103,6 +4887,20 @@
    "cta": "Get Tickets",
    "source": "The Century Room",
    "link": "https://link.dice.fm/k39616b97218"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Popular Underdog // Post Suns Game In The Rose Room",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/"
   },
   {
    "date": "2026-12-31",
@@ -5830,6 +5628,20 @@
    "cta": "Get Tickets",
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/J272eb4ad403"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Super Drive Single Release Show",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "6:30 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/super-drive-single-release-show/"
   },
   {
    "date": "2027-01-10",
@@ -8475,6 +8287,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/eddie-9v-tickets/tucson-arizona-191-toole-2027-02-06-8-pm/concert/18656768"
+  },
+  {
+   "date": "2027-02-06",
+   "title": "Emo Kids: The Nation’s Top Emo Party Band",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/ee7d1df963de"
   },
   {
    "date": "2027-02-06",
@@ -12493,6 +12319,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-doo-wop-project-tickets/scottsdale-arizona-highlands-church-1-2027-04-02-7-30-pm/concert/18853941"
+  },
+  {
+   "date": "2027-04-03",
+   "title": "Emily Mcdonald - Rewire Your Brain 2027 Tour",
+   "venue": "Crescent Ballroom",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "8:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Crescent Ballroom",
+   "link": "https://www.crescentphx.com/tm-event/emily-mcdonald-rewire-your-brain-2027-tour/"
   },
   {
    "date": "2027-04-03",
