@@ -1,290 +1,6 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "events": [
-  {
-   "date": "2026-12-03",
-   "title": "Babe Haven w/ Spaced, Scarlet DeMore",
-   "venue": "The Rebel Lounge",
-   "city": "Phoenix",
-   "genre": "rock",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43275443-babe-haven-at-rebel-lounge",
-   "details": {
-    "url": "https://www.songkick.com/concerts/43275443-babe-haven-at-rebel-lounge",
-    "official": false,
-    "listed": "8:00 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Born of Osiris, Miss May I, Convictions w/ Downswing",
-   "venue": "Nile Theater",
-   "city": "Mesa",
-   "genre": "metal",
-   "sub": "Progressive Deathcore",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43364258-born-of-osiris-at-nile-theater",
-   "details": {
-    "url": "https://www.songkick.com/concerts/43364258-born-of-osiris-at-nile-theater",
-    "official": false,
-    "listed": "7:00 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Brotality",
-   "venue": "191 Toole",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/brotality-tickets/tucson-arizona-191-toole-2026-12-03-8-pm/concert/18613072",
-   "details": {
-    "tried": "2026-12-03T15:19-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Devin Daniels & Julien Knowles Quartet | Now Then",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/ife7a3c852a3",
-   "details": {
-    "url": "https://dice.fm/event/vvpppd-devin-daniels-julien-knowles-quartet-now-then-3rd-dec-the-century-room-tucson-tickets?_branch_match_id=1657161871154201841&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9MSzVPNE62MDVKNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBJabO8OwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 20.0,
-     "text": "$20–30",
-     "fees": "+ fees"
-    },
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Fraxiom",
-   "venue": "Yucca Tap Room",
-   "city": "Tempe",
-   "genre": "bass",
-   "scale": "club",
-   "price": "$20.76 · 21+",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "19hz",
-   "link": "https://www.ticketweb.com/event/id/15024793",
-   "details": {
-    "tried": "2026-12-03T15:19-07:00",
-    "note": "page unavailable"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Giovannie and the Hired Guns",
-   "venue": "Marquee Theatre",
-   "city": "Tempe",
-   "genre": "rock",
-   "sub": "Southern Rock",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43313753-giovannie-and-the-hired-guns-at-marquee-theatre",
-   "details": {
-    "url": "https://www.songkick.com/concerts/43313753-giovannie-and-the-hired-guns-at-marquee-theatre",
-    "official": false,
-    "listed": "8:00 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Mini Trees",
-   "venue": "Club Congress",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Club Congress",
-   "link": "https://link.dice.fm/C91d505711aa",
-   "details": {
-    "url": "https://dice.fm/event/mxy2ml-mini-trees-3rd-dec-club-congress-tucson-tickets?_branch_match_id=1657161894533824462&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xe2NEwxNTA1NzRMTLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDP9QYZOwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:30 PM",
-    "show": "7:00 PM",
-    "price": {
-     "min": 18.0,
-     "text": "$18 adv · $20 door",
-     "fees": "+ fees"
-    },
-    "ages": "16+",
-    "minAge": 16,
-    "about": "a solo project",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00",
-    "goIf": "Go if you want to catch a solo project. Doors are at 6:30, but the show starts at 7."
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Redferrin (21+)",
-   "venue": "Denim & Diamonds - Mesa",
-   "city": "Mesa",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/redferrin-tickets/mesa-arizona-denim-diamonds-2-2026-12-03-9-pm/concert/18564132",
-   "details": {
-    "tried": "2026-12-03T15:19-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Rush (night 2)",
-   "venue": "Desert Diamond Arena",
-   "city": "Glendale",
-   "genre": "rock",
-   "sub": "Prog Rock",
-   "scale": "arena",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "KTAR",
-   "link": "https://www.desertdiamondarena.com/event/rush/52/",
-   "details": {
-    "url": "https://www.desertdiamondarena.com/event/rush/52/",
-    "official": true,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00",
-    "goIf": "Go if you're in the mood for prog rock."
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Sqwerv",
-   "venue": "The Orpheum Theater - Flagstaff",
-   "city": "Flagstaff",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/sqwerv-tickets/flagstaff-arizona-the-orpheum-theater-flagstaff-2026-12-03-8-pm/concert/18735328",
-   "details": {
-    "tried": "2026-12-03T15:19-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Tempo",
-   "venue": "Plaza Stage",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Plaza Stage",
-   "link": "https://link.dice.fm/Qf2093303f63",
-   "details": {
-    "url": "https://dice.fm/event/dky5eo-tempo-3rd-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657161913506068048&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9MMzKwNDY2ME4zM7avK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQC%2BtFmMOwAAAA%3D%3D",
-    "official": true,
-    "ends": "1:00 AM",
-    "listed": "9:00 PM",
-    "free": {
-     "condition": ""
-    },
-    "ages": "21+",
-    "minAge": 21,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "To The Grave",
-   "venue": "191 Toole",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/to-the-grave-1-tickets/tucson-arizona-191-toole-2026-12-03-8-pm/concert/18735867",
-   "details": {
-    "tried": "2026-12-03T15:19-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Westside's Jam Night!! (Musicians = Free Entry)",
-   "venue": "Westside Blues & Jazz",
-   "city": "Glendale",
-   "genre": "jazz",
-   "sub": "Blues & Jazz Jam",
-   "scale": "club",
-   "price": "See listing (2-drink min)",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1968270?date=2026-12-03",
-   "details": {
-    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1968270?date=2026-12-03",
-    "official": true,
-    "doors": "7:00 PM",
-    "show": "7:30 PM",
-    "price": {
-     "min": 5.0,
-     "text": "$5"
-    },
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T15:19-07:00",
-    "goIf": "Go if you want a jam session of blues & jazz jam — it's the earliest start in Glendale on Thursday. Doors are at 7, but the show starts at 7:30."
-   }
-  },
   {
    "date": "2026-12-04",
    "title": "7Th Annual Law Rocks: Phoenix",
@@ -314,8 +30,8 @@
       "name": "Law Rocks"
      }
     ],
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -332,7 +48,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/B3084e470199",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "artist not found on page"
    }
   },
@@ -350,8 +66,26 @@
    "source": "KJZZ Jazz PHX",
    "link": "https://asukerr.com",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Carrie Keller",
+   "venue": "Baddies Food Joint",
+   "city": "Flagstaff",
+   "genre": "house",
+   "sub": "Tech House / Bass House",
+   "scale": "club",
+   "price": "9pm-2am · 21+ · Fetty Entertainment",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://posh.vip/e/carrie-keller-bandos-flagstaff-copy",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "page unavailable"
    }
   },
   {
@@ -368,7 +102,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/clarion-tickets/tucson-arizona-191-toole-2026-12-04-8-pm/concert/18372438",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -386,7 +120,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/clay-walker-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-04-8-pm/concert/18409126",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -404,7 +138,7 @@
    "source": "19hz",
    "link": "https://posh.vip/e/definitive-presents-traumer",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "page unavailable"
    }
   },
@@ -446,8 +180,8 @@
       "about": "a hard rock punk band"
      }
     ],
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -464,7 +198,7 @@
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/dj-mygodcomplex-hip-hop-funk-soul-world-disco-2/",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -486,8 +220,8 @@
     "official": true,
     "ends": "9:00 PM",
     "listed": "7:00 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you want a holiday show of holiday jazz — it's the earliest start in Scottsdale on Friday."
    }
   },
@@ -512,8 +246,8 @@
      "min": 20.62,
      "text": "$20.62"
     },
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you're in the mood for moombahton — it's the only bass music show in Tucson on Friday."
    }
   },
@@ -531,7 +265,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/kpop-club-night-tickets/phoenix-arizona-walter-studios-2026-12-04-9-pm/concert/18826218",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -549,7 +283,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/f5fd371c64a9",
    "details": {
-    "url": "https://dice.fm/event/yy2vor-late-night-grupo-arizona-ft-ryan-wheless-4th-dec-the-century-room-tucson-tickets?_branch_match_id=1657053476107276494&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U8zTUsxNjdMNjNJtLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAt9nQMOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/yy2vor-late-night-grupo-arizona-ft-ryan-wheless-4th-dec-the-century-room-tucson-tickets?_branch_match_id=1657363639199637861&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U8zTUsxNjdMNjNJtLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAt9nQMOwAAAA%3D%3D",
     "official": true,
     "show": "10:30 PM",
     "price": {
@@ -559,8 +293,8 @@
     "ages": "21+",
     "minAge": 21,
     "about": "a dynamic classical and jazz fusion chamber ensemble",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you want to catch a dynamic classical and jazz fusion chamber ensemble."
    }
   },
@@ -578,7 +312,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/marten-horger-1-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-04-9-pm/concert/18991397",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -614,7 +348,7 @@
      }
     ],
     "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you're in the mood for house — it runs later than anything else in Phoenix on Friday. Ceej is on the bill too."
    }
   },
@@ -632,7 +366,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/no-duh-no-doubt-tribute-tickets/scottsdale-arizona-casino-arizona-2026-12-04-7-30-pm/concert/18687527",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -650,7 +384,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pedro-fernandez-tickets/phoenix-arizona-arizona-financial-theatre-2026-12-04-8-pm/concert/18478076",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -668,7 +402,7 @@
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/z0bd44776566",
    "details": {
-    "url": "https://dice.fm/event/xe82g3-ritmo-con-dj-osman-4th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657053493860820885&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a8ySEoxMTE3NzM1M7OvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB%2FMLO1OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/xe82g3-ritmo-con-dj-osman-4th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657363657499592601&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a8ySEoxMTE3NzM1M7OvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB%2FMLO1OwAAAA%3D%3D",
     "official": true,
     "ends": "2:00 AM",
     "listed": "10:00 PM",
@@ -677,8 +411,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -695,7 +429,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/Ee9636e36d8d",
    "details": {
-    "url": "https://dice.fm/event/v358ml-someday-well-all-be-free-aria-ratcliff-sings-donny-hathaway-4th-dec-the-century-room-tucson-tickets?_branch_match_id=1657053511631324771&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdNtTQzNks1NkuxSLGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4TVSkOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/v358ml-someday-well-all-be-free-aria-ratcliff-sings-donny-hathaway-4th-dec-the-century-room-tucson-tickets?_branch_match_id=1657363675403106109&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdNtTQzNks1NkuxSLGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4TVSkOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -706,8 +440,8 @@
     },
     "ages": "16+",
     "minAge": 16,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -729,8 +463,8 @@
     "doors": "6:00 PM",
     "show": "7:30 PM",
     "note": "two-drink minimum",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you're in the mood for soul. Doors are at 6, but the show starts at 7:30."
    }
   },
@@ -748,7 +482,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/f8a367b13f8e",
    "details": {
-    "url": "https://dice.fm/event/53kayk-sqwerv-winter-tour-4th-dec-club-congress-tucson-tickets?_branch_match_id=1657053529830093981&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U%2BzSDQ2M08yNE6zSLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAz%2B1D%2FOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/53kayk-sqwerv-winter-tour-4th-dec-club-congress-tucson-tickets?_branch_match_id=1657363693457039638&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U%2BzSDQ2M08yNE6zSLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAz%2B1D%2FOwAAAA%3D%3D",
     "official": true,
     "doors": "7:00 PM",
     "show": "8:00 PM",
@@ -759,8 +493,8 @@
     },
     "ages": "16+",
     "minAge": 16,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -777,7 +511,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/steve-poltz-tickets/flagstaff-arizona-coconino-center-for-the-arts-2026-12-04-7-30-pm/concert/18735827",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -795,7 +529,7 @@
    "source": "19hz",
    "link": "https://posh.vip/e/sub-terra-presents-instead-of-seven-88mph",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "page unavailable"
    }
   },
@@ -813,7 +547,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/swing-into-the-holidays-tickets/tempe-arizona-tempe-center-for-the-arts-2026-12-04-7-30-pm/concert/18735384",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -831,7 +565,7 @@
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/Yc03802249b0",
    "details": {
-    "url": "https://dice.fm/event/k67g6q-tesoro-4th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657053548152185577&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9MNjC2MDAyMrFMMrCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQADM9rmOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/k67g6q-tesoro-4th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657363712959169328&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9MNjC2MDAyMrFMMrCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQADM9rmOwAAAA%3D%3D",
     "official": true,
     "doors": "7:00 PM",
     "show": "7:30 PM",
@@ -842,8 +576,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -867,8 +601,8 @@
      "min": 44.5,
      "text": "$44.50–54.50"
     },
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you're in the mood for pop."
    }
   },
@@ -885,7 +619,7 @@
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43334215-thee-phantom-at-marquee-theatre",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -903,7 +637,7 @@
    "source": "19hz",
    "link": "https://www.tixr.com/groups/relentlessbeats/events/tvboo-200935",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "page unavailable"
    }
   },
@@ -919,7 +653,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-acronym-3/"
+   "link": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-acronym-3/",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "date not confirmed on page"
+   }
   },
   {
    "date": "2026-12-05",
@@ -933,7 +671,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/a-j-mclean-tickets/tucson-arizona-fox-tucson-theatre-2026-12-05-7-30-pm/concert/18346651"
+   "link": "https://seatgeek.com/a-j-mclean-tickets/tucson-arizona-fox-tucson-theatre-2026-12-05-7-30-pm/concert/18346651",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -947,7 +689,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/archer-oh-tickets/phoenix-arizona-walter-studios-2026-12-05-7-pm/concert/18736011"
+   "link": "https://seatgeek.com/archer-oh-tickets/phoenix-arizona-walter-studios-2026-12-05-7-pm/concert/18736011",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -961,7 +707,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/authority-zero-tickets/tucson-arizona-191-toole-2026-12-05-7-pm/concert/18606427"
+   "link": "https://seatgeek.com/authority-zero-tickets/tucson-arizona-191-toole-2026-12-05-7-pm/concert/18606427",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -975,7 +725,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Plaza Stage",
-   "link": "https://link.dice.fm/Z86c22106820"
+   "link": "https://link.dice.fm/Z86c22106820",
+   "details": {
+    "url": "https://dice.fm/event/v3xlg6-beyond-30-over-30s-outdoor-day-party-80s-90s-5th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1657363776383893737&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y%2ByMEs2MjI0MLMwMrCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBqcV8cOwAAAA%3D%3D",
+    "official": true,
+    "ends": "9:00 PM",
+    "listed": "4:00 PM",
+    "price": {
+     "min": 18.5,
+     "text": "$18.50",
+     "fees": "+ fees"
+    },
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
+   }
   },
   {
    "date": "2026-12-05",
@@ -989,7 +752,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/black-tiger-sex-machine-tickets/mesa-arizona-mesa-amphitheatre-2026-12-05-5-pm/concert/18548005"
+   "link": "https://seatgeek.com/black-tiger-sex-machine-tickets/mesa-arizona-mesa-amphitheatre-2026-12-05-5-pm/concert/18548005",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1003,7 +770,22 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/Scf0b204d5c2"
+   "link": "https://link.dice.fm/Scf0b204d5c2",
+   "details": {
+    "url": "https://dice.fm/event/nvrmyl-dmitri-matheny-pete-swan-louie-louie-louie-5th-dec-the-century-room-tucson-tickets?_branch_match_id=1657363794760278492&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9OTjNIMjIwSTFNNrKvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBbsCU6OwAAAA%3D%3D",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 25.0,
+     "text": "$25–35",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1017,7 +799,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/grand-funk-railroad-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2026-12-05-8-pm/concert/18932042"
+   "link": "https://seatgeek.com/grand-funk-railroad-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2026-12-05-8-pm/concert/18932042",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1031,7 +817,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://www.ticketmaster.com/lost-in-dreams-phoenix-arizona-12-05-2026/event/19006553B35A72AA?CAMEFROM=CFC_INSOMNIAC_OTHER_19HZ_LIDAZ-VANBUREN"
+   "link": "https://www.ticketmaster.com/lost-in-dreams-phoenix-arizona-12-05-2026/event/19006553B35A72AA?CAMEFROM=CFC_INSOMNIAC_OTHER_19HZ_LIDAZ-VANBUREN",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1045,7 +835,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/mack-geiger-tickets/mesa-arizona-nile-theater-mesa-2026-12-05-8-pm/concert/18889856"
+   "link": "https://seatgeek.com/mack-geiger-tickets/mesa-arizona-nile-theater-mesa-2026-12-05-8-pm/concert/18889856",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1059,7 +853,14 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43437673-night-lovell-at-marquee-theatre"
+   "link": "https://www.songkick.com/concerts/43437673-night-lovell-at-marquee-theatre",
+   "details": {
+    "url": "https://www.songkick.com/concerts/43437673-night-lovell-at-marquee-theatre",
+    "official": false,
+    "status": "Canceled",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1073,7 +874,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/no-duh-no-doubt-tribute-tickets/scottsdale-arizona-casino-arizona-2026-12-05-7-30-pm/concert/18687526"
+   "link": "https://seatgeek.com/no-duh-no-doubt-tribute-tickets/scottsdale-arizona-casino-arizona-2026-12-05-7-30-pm/concert/18687526",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1087,7 +892,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Club Congress",
-   "link": "https://link.dice.fm/Zcdfaff13a6f"
+   "link": "https://link.dice.fm/Zcdfaff13a6f",
+   "details": {
+    "url": "https://dice.fm/event/g5vw2p-phenomena-w-walters-the-don-5th-dec-club-congress-tucson-tickets?_branch_match_id=1657363812900749482&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KTklLTEszNE40S7OvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAUT2eqOwAAAA%3D%3D",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "10:00 PM",
+    "free": {
+     "condition": ""
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1101,7 +919,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://www.tixr.com/groups/relentlessbeats/events/road-to-gem-jam-ft-shiba-san-211890"
+   "link": "https://www.tixr.com/groups/relentlessbeats/events/road-to-gem-jam-ft-shiba-san-211890",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1115,7 +937,16 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1971214?date=2026-12-05"
+   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1971214?date=2026-12-05",
+   "details": {
+    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1971214?date=2026-12-05",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "7:30 PM",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
+    "goIf": "Go if you're in the mood for motown. Doors are at 6, but the show starts at 7:30."
+   }
   },
   {
    "date": "2026-12-05",
@@ -1129,7 +960,16 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/the-james-hunter-six/"
+   "link": "https://mim.org/events/the-james-hunter-six/",
+   "details": {
+    "url": "https://mim.org/events/the-james-hunter-six/",
+    "official": true,
+    "listed": "9:00 AM",
+    "about": "a Grammy-nominated singer",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
+    "goIf": "Go if you want to catch a Grammy-nominated singer — it's the earliest start in Phoenix on Saturday."
+   }
   },
   {
    "date": "2026-12-05",
@@ -1143,7 +983,32 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/the-kilans-could-you-keep-it-dark-tour/"
+   "link": "https://www.valleybarphx.com/tm-event/the-kilans-could-you-keep-it-dark-tour/",
+   "details": {
+    "url": "https://www.valleybarphx.com/tm-event/the-kilans-could-you-keep-it-dark-tour/",
+    "official": true,
+    "doors": "7:00 PM",
+    "show": "7:30 PM",
+    "price": {
+     "min": 20.0,
+     "text": "$20 adv · $23 door",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "lineup": [
+     {
+      "name": "The Kilans",
+      "about": "an indie rock band from Salt"
+     },
+     {
+      "name": "Margot Sinclair"
+     }
+    ],
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
+    "goIf": "Go if you want to catch an indie rock band from Salt. Margot Sinclair is on the bill too."
+   }
   },
   {
    "date": "2026-12-05",
@@ -1157,7 +1022,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://www.eventbrite.com/e/the-outbreak-the-dead-dont-sleep-tickets-2003651705187"
+   "link": "https://www.eventbrite.com/e/the-outbreak-the-dead-dont-sleep-tickets-2003651705187",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "artist not found on page"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1171,7 +1040,29 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom"
+   "link": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom",
+   "details": {
+    "url": "https://www.crescentphx.com/tm-event/the-pineapple-thief/",
+    "official": true,
+    "doors": "7:00 PM",
+    "show": "8:00 PM",
+    "price": {
+     "min": 35.0,
+     "text": "$35–40",
+     "fees": "+ fees"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "The Pineapple Thief",
+      "about": "a Led by songwriter"
+     }
+    ],
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
+    "goIf": "Go if you want to catch a Led by songwriter. Doors are at 7, but the show starts at 8."
+   }
   },
   {
    "date": "2026-12-05",
@@ -1185,7 +1076,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/tower-of-power-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-05-8-pm/concert/18512267"
+   "link": "https://seatgeek.com/tower-of-power-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-05-8-pm/concert/18512267",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1199,7 +1094,36 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://wl.eventim.us/event/truth-wraz-x-hypho-contra-deep-dark-and-dangerous/707601?afflky=WalterWhereHouse"
+   "link": "https://wl.eventim.us/event/truth-wraz-x-hypho-contra-deep-dark-and-dangerous/707601?afflky=WalterWhereHouse",
+   "details": {
+    "url": "https://wl.eventim.us/event/truth-wraz-x-hypho-contra-deep-dark-and-dangerous/707601?afflky=WalterWhereHouse",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "9:00 PM",
+    "price": {
+     "min": 35.19,
+     "text": "$35.19"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "Truth"
+     },
+     {
+      "name": "Wraz x Hypho"
+     },
+     {
+      "name": "Cøntra"
+     },
+     {
+      "name": "Soaplab"
+     }
+    ],
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
+    "goIf": "Go if you're in the mood for deep dubstep — it's the only bass music show in Phoenix on Saturday. Wraz x Hypho, Cøntra and Soaplab are on the bill too."
+   }
   },
   {
    "date": "2026-12-05",
@@ -1213,7 +1137,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/victoria-monet-tickets/phoenix-arizona-arizona-financial-theatre-2026-12-05-8-pm/concert/18579787"
+   "link": "https://seatgeek.com/victoria-monet-tickets/phoenix-arizona-arizona-financial-theatre-2026-12-05-8-pm/concert/18579787",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1227,7 +1155,14 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43411725-whitey-morgan-and-the-78s-at-nile-theater"
+   "link": "https://www.songkick.com/concerts/43411725-whitey-morgan-and-the-78s-at-nile-theater",
+   "details": {
+    "url": "https://www.songkick.com/concerts/43411725-whitey-morgan-and-the-78s-at-nile-theater",
+    "official": false,
+    "listed": "8:00 PM",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
+   }
   },
   {
    "date": "2026-12-05",
@@ -1241,7 +1176,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/x3butterfly-tickets/phoenix-arizona-roosevelt-row-marketplace-2026-12-05-9-pm/concert/18863826"
+   "link": "https://seatgeek.com/x3butterfly-tickets/phoenix-arizona-roosevelt-row-marketplace-2026-12-05-9-pm/concert/18863826",
+   "details": {
+    "tried": "2026-12-04T04:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-06",
@@ -1718,7 +1657,7 @@
    "source": "KTAR",
    "link": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "page unavailable"
    }
   },
@@ -1736,7 +1675,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/hudson-westbrook-tickets/tempe-arizona-mullett-arena-2026-12-09-7-pm/concert/18370892",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -1894,7 +1833,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -2041,8 +1980,8 @@
     "url": "https://www.songkick.com/concerts/43464114-format-at-nile-theater",
     "official": false,
     "listed": "7:30 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -2383,8 +2322,8 @@
     "url": "https://www.songkick.com/concerts/43464118-format-at-nile-theater",
     "official": false,
     "listed": "7:30 PM",
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00"
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00"
    }
   },
   {
@@ -2403,8 +2342,8 @@
    "details": {
     "url": "https://www.desertdiamondarena.com/event/alt-az-93-3-presents%3a-ugly-sweater-holiday-party-with-sublime-slightly-stoopid-and-codefendants/108/",
     "official": true,
-    "checked": "2026-12-03",
-    "tried": "2026-12-03T08:08-07:00",
+    "checked": "2026-12-04",
+    "tried": "2026-12-04T04:41-07:00",
     "goIf": "Go if you want a holiday show of reggae rock."
    }
   },
@@ -4155,7 +4094,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/president-gator-25th-anniversary-show-miniature-phoenix-arizona-12-19-2026/event/190064FD00FDC9DF",
    "details": {
-    "tried": "2026-12-03T08:08-07:00",
+    "tried": "2026-12-04T04:41-07:00",
     "note": "page unavailable"
    }
   },
@@ -9673,6 +9612,20 @@
   },
   {
    "date": "2027-02-20",
+   "title": "Party Pupils Presents: Yacht House @ Thunderbird Lounge",
+   "venue": "Thunderbird Lounge",
+   "city": "Phoenix",
+   "genre": "house",
+   "sub": "Future Funk / House",
+   "scale": "club",
+   "price": "8pm · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.ticketweb.com/event/id/15068463"
+  },
+  {
+   "date": "2027-02-20",
    "title": "*Postponed* Sawyer Hill - Everybody'S Home, Nobody'S Happy World Tour *Postponed*",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -10720,6 +10673,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/brakence-tickets/phoenix-arizona-the-van-buren-2027-03-05-8-pm/concert/18726589"
+  },
+  {
+   "date": "2027-03-05",
+   "title": "Com Truise (DJ Set)",
+   "venue": "Thunderbird Lounge",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "Synthpop / Downtempo",
+   "scale": "club",
+   "price": "9pm · $11.47 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.ticketweb.com/event/id/15072653"
   },
   {
    "date": "2027-03-05",
