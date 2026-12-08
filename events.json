@@ -15,7 +15,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/celtic-christmas-tickets/tucson-arizona-fox-tucson-theatre-2026-12-08-7-30-pm/concert/18398984",
    "details": {
-    "tried": "2026-12-08T01:36-07:00",
+    "tried": "2026-12-08T16:37-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -33,7 +33,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/ib9d25c0e344",
    "details": {
-    "url": "https://dice.fm/event/mxw8qv-bryan-eng-talk-of-the-town-tuesday-8th-dec-the-century-room-tucson-tickets?_branch_match_id=1658766779183195723&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9MskwxMk02SDU2MbGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZPkLfOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/mxw8qv-bryan-eng-talk-of-the-town-tuesday-8th-dec-the-century-room-tucson-tickets?_branch_match_id=1658993285728120286&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9MskwxMk02SDU2MbGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZPkLfOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -43,7 +43,7 @@
      "fees": "+ fees"
     },
     "checked": "2026-12-08",
-    "tried": "2026-12-08T01:36-07:00"
+    "tried": "2026-12-08T16:37-07:00"
    }
   },
   {
@@ -64,7 +64,7 @@
     "official": false,
     "listed": "7:30 PM",
     "checked": "2026-12-08",
-    "tried": "2026-12-08T01:36-07:00"
+    "tried": "2026-12-08T16:37-07:00"
    }
   },
   {
@@ -81,7 +81,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/matt-hansen-the-orchid-tour-phoenix-arizona-12-08-2026/event/190064B3D6128D59",
    "details": {
-    "tried": "2026-12-08T01:36-07:00",
+    "tried": "2026-12-08T16:37-07:00",
     "note": "page unavailable"
    }
   },
@@ -99,7 +99,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/scott-bradlee-s-postmodern-jukebox-tickets/tucson-arizona-rialto-theatre-2026-12-08-8-pm/concert/18225429",
    "details": {
-    "tried": "2026-12-08T01:36-07:00",
+    "tried": "2026-12-08T16:37-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -117,7 +117,7 @@
    "source": "KJZZ Jazz PHX",
    "link": "https://mim.org",
    "details": {
-    "tried": "2026-12-08T01:36-07:00",
+    "tried": "2026-12-08T16:37-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -135,7 +135,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-muppet-christmas-carol-tickets/phoenix-arizona-orpheum-theatre-phoenix-2026-12-08-6-31-pm/concert/18793669",
    "details": {
-    "tried": "2026-12-08T01:36-07:00",
+    "tried": "2026-12-08T16:37-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -173,7 +173,7 @@
      }
     ],
     "checked": "2026-12-08",
-    "tried": "2026-12-08T01:36-07:00"
+    "tried": "2026-12-08T16:37-07:00"
    }
   },
   {
@@ -2090,6 +2090,20 @@
   },
   {
    "date": "2026-12-17",
+   "title": "Jason Zerafa & Friends Holiday Special",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "6:30 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/jason-zerafa-friends-holiday-special/"
+  },
+  {
+   "date": "2026-12-17",
    "title": "Latin Night With Dj Reco",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -3184,6 +3198,20 @@
   },
   {
    "date": "2026-12-26",
+   "title": "diamond* and PradaBagShawty",
+   "venue": "Nile Theater - Mesa",
+   "city": "Mesa",
+   "genre": "hiphop",
+   "sub": "Rap",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/diamond-1-tickets/mesa-arizona-nile-theater-mesa-2026-12-26-7-30-pm/concert/19037079"
+  },
+  {
+   "date": "2026-12-26",
    "title": "Dj Matty Rob // Funk / Disco / Hip Hop / R&B / Electronic / House",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -3698,6 +3726,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-01-7-30-pm/concert/18758982"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "130 CLUB: HIP HOP + R&B w/ DJ JME LEE",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "hiphop",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-jme-lee-2/"
   },
   {
    "date": "2027-01-02",
@@ -4677,6 +4719,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/teenage-bottlerocket-tickets/mesa-arizona-the-rosetta-room-2027-01-15-7-30-pm/concert/18859401"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Veondre Mitchell",
+   "venue": "Club Contact",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/veondre-mitchell-tickets/phoenix-arizona-thundercat-lounge-2027-01-15-9-pm/concert/19036043"
   },
   {
    "date": "2027-01-15",
@@ -7549,6 +7605,20 @@
   },
   {
    "date": "2027-02-11",
+   "title": "John Stowell Trio",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/vb189327bbfb"
+  },
+  {
+   "date": "2027-02-11",
    "title": "Naethan Apollo",
    "venue": "Nile Theater",
    "city": "Mesa",
@@ -7798,6 +7868,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/coors-light-birds-nest-tickets/scottsdale-arizona-tpc-scottsdale-2027-02-13-3-pm/concert/18549333"
+  },
+  {
+   "date": "2027-02-13",
+   "title": "Dead Floyd",
+   "venue": "Hotel Monte Vista",
+   "city": "Flagstaff",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/dead-floyd-tickets/flagstaff-arizona-monte-vista-lounge-2027-02-13-8-pm/concert/19034028"
   },
   {
    "date": "2027-02-13",
@@ -8613,6 +8697,20 @@
   },
   {
    "date": "2027-02-22",
+   "title": "Gatta Morta",
+   "venue": "Crescent Ballroom",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "7:30 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Crescent Ballroom",
+   "link": "https://www.crescentphx.com/tm-event/gatta-morta/"
+  },
+  {
+   "date": "2027-02-22",
    "title": "Girl Ultra: el Tour de RRRomeo",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -8666,6 +8764,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/emmet-cohen-trio/2027-02-23/1/"
+  },
+  {
+   "date": "2027-02-23",
+   "title": "Gatta Morta",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Sd3b9da60d7d"
   },
   {
    "date": "2027-02-23",
@@ -9705,6 +9817,20 @@
   },
   {
    "date": "2027-03-06",
+   "title": "Jason Carter Band",
+   "venue": "Hotel Monte Vista",
+   "city": "Flagstaff",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/jason-carter-band-tickets/flagstaff-arizona-monte-vista-lounge-2027-03-06-8-pm/concert/19034026"
+  },
+  {
+   "date": "2027-03-06",
    "title": "Mark Chesnutt",
    "venue": "We-Ko-Pa Casino Resort",
    "city": "Fort McDowell",
@@ -9828,6 +9954,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/firewind-tickets/mesa-arizona-the-rosetta-room-2027-03-07-6-30-pm/concert/18864767"
+  },
+  {
+   "date": "2027-03-07",
+   "title": "Golden Cats",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "7:00 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/golden-cats/"
   },
   {
    "date": "2027-03-07",
@@ -10502,6 +10642,20 @@
    "link": "https://wl.eventim.us/event/saxsquatch/708039?afflky=WalterStudios"
   },
   {
+   "date": "2027-03-15",
+   "title": "Starset",
+   "venue": "The Van Buren",
+   "city": "Phoenix",
+   "genre": "house",
+   "sub": "Rock / Alternative / Electronic / Pop / Punk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/starset-tickets/phoenix-arizona-the-van-buren-2027-03-15-6-15-pm/concert/19036426"
+  },
+  {
    "date": "2027-03-16",
    "title": "Julieta Venegas",
    "venue": "Rialto Theatre",
@@ -10741,6 +10895,20 @@
   },
   {
    "date": "2027-03-19",
+   "title": "Dustin Lynch",
+   "venue": "Harrah's Ak Chin Casino Resort",
+   "city": "Maricopa",
+   "genre": "country",
+   "sub": "Country / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/dustin-lynch-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-03-19-8-pm/concert/19033896"
+  },
+  {
+   "date": "2027-03-19",
    "title": "Mod Sun: Don'T Be A Poet Tour",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -10780,6 +10948,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/the-irish-tenors/2027-03-19/"
+  },
+  {
+   "date": "2027-03-20",
+   "title": "Chelo with Lorenzo de Monteclaro",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "genre": "world",
+   "sub": "Pop / Latin",
+   "scale": "arena",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/chelo-tickets/glendale-arizona-desert-diamond-arena-2027-03-20-7-30-pm/concert/19031295"
   },
   {
    "date": "2027-03-20",
@@ -11468,6 +11650,20 @@
    "link": "https://seatgeek.com/poison-the-well-tickets/phoenix-arizona-the-van-buren-2027-03-30-8-pm/concert/18740147"
   },
   {
+   "date": "2027-03-30",
+   "title": "The Casualties: Eye for an Eye Tour",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Q463a1099155"
+  },
+  {
    "date": "2027-03-31",
    "title": "Boy Throb",
    "venue": "The Van Buren",
@@ -12141,6 +12337,20 @@
   },
   {
    "date": "2027-04-09",
+   "title": "Okonski",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "7:30 PM",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/okonski/"
+  },
+  {
+   "date": "2027-04-09",
    "title": "Slow Crush",
    "venue": "The Rosetta Room",
    "city": "Mesa",
@@ -12152,6 +12362,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/slow-crush-tickets/mesa-arizona-the-rosetta-room-2027-04-09-7-pm/concert/18859403"
+  },
+  {
+   "date": "2027-04-09",
+   "title": "Tove Lo with Coco & Clair Clair",
+   "venue": "Marquee Theatre - Tempe, AZ",
+   "city": "Tempe",
+   "genre": "techno",
+   "sub": "Pop / Rock / Electronic / Techno",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/tove-lo-tickets/tempe-arizona-marquee-theatre-tempe-az-2027-04-09-8-pm/concert/19032474"
   },
   {
    "date": "2027-04-10",
@@ -12320,6 +12544,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/clap-your-hands-say-yeah-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-04-12-8-pm/concert/18820000"
+  },
+  {
+   "date": "2027-04-12",
+   "title": "Movements",
+   "venue": "Rialto Theatre",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/movements-tickets/tucson-arizona-rialto-theatre-2027-04-12-7-pm/concert/19037101"
   },
   {
    "date": "2027-04-13",
@@ -13482,6 +13720,20 @@
    "cta": "Get Tickets",
    "source": "Crescent Ballroom",
    "link": "https://www.crescentphx.com/tm-event/racing-mount-pleasant/"
+  },
+  {
+   "date": "2027-05-06",
+   "title": "Beck",
+   "venue": "Arizona Financial Theatre",
+   "city": "Phoenix",
+   "genre": "folk",
+   "sub": "Pop / Rock / Alternative / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/beck-tickets/phoenix-arizona-arizona-financial-theatre-2027-05-06-7-30-pm/concert/19036452"
   },
   {
    "date": "2027-05-06",
