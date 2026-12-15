@@ -35,7 +35,7 @@
      }
     ],
     "checked": "2026-12-15",
-    "tried": "2026-12-15T03:09-07:00"
+    "tried": "2026-12-15T10:03-07:00"
    }
   },
   {
@@ -52,7 +52,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/cece-winans-tickets/phoenix-arizona-arizona-financial-theatre-2026-12-15-7-pm/concert/18361639",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -70,7 +70,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/cole-phillips-tickets/phoenix-arizona-the-dirty-drummer-at-pierce-plaza-2026-12-15-8-pm/concert/18859429",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -88,7 +88,7 @@
    "source": "KJZZ Jazz PHX",
    "link": "https://mim.org",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -106,7 +106,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/how-the-grouch-stole-christmas-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-15-8-pm/concert/18847039",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -124,7 +124,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/john-cameron-mitchell-hedwig-25th-anniversary-phoenix-arizona-12-15-2026/event/1900648EBE2F7883",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "page unavailable"
    }
   },
@@ -142,7 +142,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/levi-platero-tickets/tucson-arizona-la-rosa-tucson-2026-12-15-7-30-pm/concert/18859446",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -160,7 +160,25 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/luis-coronel-tickets/mesa-arizona-the-rosetta-room-2026-12-15-8-pm/concert/18859400",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Pam Tillis",
+   "venue": "Del E. Webb Center For The Performing Arts",
+   "city": "Wickenburg",
+   "genre": "country",
+   "sub": "Country / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/pam-tillis-tickets/wickenburg-arizona-del-e-webb-center-for-the-performing-arts-2026-12-15-7-30-pm/concert/19081004",
+   "details": {
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -182,7 +200,7 @@
     "official": false,
     "listed": "7:00 PM",
     "checked": "2026-12-15",
-    "tried": "2026-12-15T03:09-07:00"
+    "tried": "2026-12-15T10:03-07:00"
    }
   },
   {
@@ -199,7 +217,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/w75a4dc15d1e",
    "details": {
-    "url": "https://dice.fm/event/av88nv-the-mainliners-15th-dec-club-congress-tucson-tickets?_branch_match_id=1661326901010782910&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S83N000SUk2NE0xTLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB1DryCOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/av88nv-the-mainliners-15th-dec-club-congress-tucson-tickets?_branch_match_id=1661430986412626849&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S83N000SUk2NE0xTLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB1DryCOwAAAA%3D%3D",
     "official": true,
     "doors": "7:00 PM",
     "show": "7:30 PM",
@@ -211,7 +229,7 @@
     "ages": "21+",
     "minAge": 21,
     "checked": "2026-12-15",
-    "tried": "2026-12-15T03:09-07:00"
+    "tried": "2026-12-15T10:03-07:00"
    }
   },
   {
@@ -248,7 +266,7 @@
      }
     ],
     "checked": "2026-12-15",
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "goIf": "Go if you're in the mood for alt pop — it's the only pop show in Phoenix on Tuesday. Khal!l is on the bill too."
    }
   },
@@ -266,7 +284,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/victor-wooten-and-the-wooten-brothers-tickets/tucson-arizona-fox-tucson-theatre-2026-12-15-7-30-pm/concert/18351126",
    "details": {
-    "tried": "2026-12-15T03:09-07:00",
+    "tried": "2026-12-15T10:03-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -6966,6 +6984,20 @@
   },
   {
    "date": "2027-02-12",
+   "title": "Insane Clown Posse",
+   "venue": "Marquee Theatre - Tempe, AZ",
+   "city": "Tempe",
+   "genre": "hiphop",
+   "sub": "Hip-hop / Pop / Rap / Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/insane-clown-posse-tickets/tempe-arizona-marquee-theatre-tempe-az-2027-02-12-5-30-pm/concert/19081102"
+  },
+  {
+   "date": "2027-02-12",
    "title": "Los Tucanes De Tijuana",
    "venue": "Desert Diamond Arena",
    "city": "Glendale",
@@ -7173,6 +7205,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/flans-tickets/tucson-arizona-linda-ronstadt-music-hall-2027-02-13-8-pm/concert/18612650"
+  },
+  {
+   "date": "2027-02-13",
+   "title": "Insane Clown Posse",
+   "venue": "Marquee Theatre - Tempe, AZ",
+   "city": "Tempe",
+   "genre": "hiphop",
+   "sub": "Hip-hop / Pop / Rap / Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/insane-clown-posse-tickets/tempe-arizona-marquee-theatre-tempe-az-2027-02-13-5-30-pm/concert/19081106"
   },
   {
    "date": "2027-02-13",
@@ -11544,6 +11590,20 @@
   },
   {
    "date": "2027-04-03",
+   "title": "Bonnie Raitt",
+   "venue": "Findlay Toyota Center",
+   "city": "Prescott Valley",
+   "genre": "blues",
+   "sub": "Classic Rock / Country / Rock / Blues / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/bonnie-raitt-tickets/prescott-valley-arizona-findlay-toyota-center-2027-04-03-7-pm/concert/19080521"
+  },
+  {
+   "date": "2027-04-03",
    "title": "Emily Mcdonald - Rewire Your Brain 2027 Tour",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -11698,6 +11758,20 @@
   },
   {
    "date": "2027-04-05",
+   "title": "Bonnie Raitt",
+   "venue": "Linda Ronstadt Music Hall",
+   "city": "Tucson",
+   "genre": "blues",
+   "sub": "Classic Rock / Country / Rock / Blues / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/bonnie-raitt-tickets/tucson-arizona-linda-ronstadt-music-hall-2027-04-05-7-30-pm/concert/19080687"
+  },
+  {
+   "date": "2027-04-05",
    "title": "Delta Sleep",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -11849,6 +11923,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-palms-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-04-07-8-pm/concert/18819990"
+  },
+  {
+   "date": "2027-04-07",
+   "title": "The Ultimate Doors",
+   "venue": "Rialto Theatre",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/znora-tickets/tucson-arizona-rialto-theatre-2027-04-07-8-pm/concert/19081162"
   },
   {
    "date": "2027-04-08",
@@ -13095,6 +13183,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/meshuggah-tickets/phoenix-arizona-arizona-financial-theatre-2027-04-27-7-pm/concert/18724681"
+  },
+  {
+   "date": "2027-04-28",
+   "title": "Spencer Sutherland: Lé Lovesick Tour",
+   "venue": "Crescent Ballroom",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "7:30 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Crescent Ballroom",
+   "link": "https://www.crescentphx.com/tm-event/spencer-sutherland-le-lovesick-tour/"
   },
   {
    "date": "2027-04-29",
@@ -14581,6 +14683,20 @@
    "link": "https://theravenscroft.com/event/jazzbird-nights-francine-reed-5/"
   },
   {
+   "date": "2027-06-18",
+   "title": "Mary Chapin Carpenter",
+   "venue": "Fox Tucson Theatre",
+   "city": "Tucson",
+   "genre": "country",
+   "sub": "Country / Pop / Rock / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/mary-chapin-carpenter-tickets/tucson-arizona-fox-tucson-theatre-2027-06-18-8-pm/concert/19080784"
+  },
+  {
    "date": "2027-06-19",
    "title": "Donny Osmond",
    "venue": "Harrah's Ak Chin Casino Resort",
@@ -14593,6 +14709,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/donny-osmond-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-06-19-8-pm/concert/18726364"
+  },
+  {
+   "date": "2027-06-19",
+   "title": "Mary Chapin Carpenter",
+   "venue": "Scottsdale Community College Performing Arts Center",
+   "city": "Scottsdale",
+   "genre": "country",
+   "sub": "Country / Pop / Rock / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/mary-chapin-carpenter-tickets/scottsdale-arizona-scottsdale-community-college-performing-arts-center-2027-06-19-7-30-pm/concert/19082418"
   },
   {
    "date": "2027-06-20",
