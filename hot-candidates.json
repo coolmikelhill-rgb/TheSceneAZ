@@ -1,35 +1,12 @@
 {
  "_how_it_works": "Suggestions only. Each candidate has one strong signal or two different supporting signals from the show's official page or listings. An editor checks the evidence links, rewrites suggestedWhy as a specific one-line tip, and copies approved shows into hot.json (link, date, why, evidence, checked). Nothing here appears on the site by itself.",
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "window": [
-  "2026-12-14",
-  "2027-01-12"
+  "2026-12-21",
+  "2027-01-19"
  ],
- "fetches": 101,
+ "fetches": 103,
  "candidates": [
-  {
-   "link": "https://www.valleybarphx.com/tm-event/bryan-andrews/",
-   "date": "2026-12-15",
-   "title": "Bryan Andrews",
-   "venue": "Valley Bar",
-   "city": "Phoenix",
-   "strength": "strong",
-   "signals": [
-    {
-     "kind": "breakout",
-     "strength": "strong",
-     "label": "Breakout momentum",
-     "quote": "g recognition from Rolling Stone, Billboard, NBC News, Don Lemon, MusicRow, and more. His breakout track \"The Older I Get\" topped Billboard's Country Digital Song Sales, Digital Song Sales",
-     "source": "https://www.valleybarphx.com/tm-event/bryan-andrews/"
-    }
-   ],
-   "evidence": [
-    "https://www.valleybarphx.com/tm-event/bryan-andrews/"
-   ],
-   "suggestedWhy": "Bryan Andrews is mid-breakout (g recognition from Rolling Stone, Billboard, NBC News, Don Lemon, MusicRow, and more. His breakout track \"The ) -- catch them in this room while you still can.",
-   "checked": "2026-12-14",
-   "approved": false
-  },
   {
    "link": "https://www.songkick.com/concerts/43466533-benny-benack-iii-at-century-room",
    "date": "2026-12-26",
@@ -43,14 +20,14 @@
      "strength": "strong",
      "label": "Breakout momentum",
      "quote": "of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/his vocalese rendition of \"Social Call,\" ft. Veronica Swift, which has been",
-     "source": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1660977973388310978&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667600744046872&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D"
     },
     {
      "kind": "release_news",
      "strength": "supporting",
      "label": "New release or award news",
      "quote": "the world. He has crooned his way to millions more listeners alongside groups such as the Grammy-winning “8-Bit Big Band” and YouTube sensation “Postmodern Jukebox”. His 2023 album “Third Time’s",
-     "source": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1660977973388310978&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667600744046872&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D"
     },
     {
      "kind": "multi_night",
@@ -61,11 +38,11 @@
     }
    ],
    "evidence": [
-    "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1660977973388310978&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D",
+    "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667600744046872&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D",
     "https://www.songkick.com/concerts/43466533-benny-benack-iii-at-century-room"
    ],
    "suggestedWhy": "Benny Benack III is mid-breakout (of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/h) -- catch them in this room while you still can.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -81,14 +58,14 @@
      "strength": "strong",
      "label": "Breakout momentum",
      "quote": "of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/his vocalese rendition of \"Social Call,\" ft. Veronica Swift, which has been",
-     "source": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978032698781158&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667815861361491&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D"
     },
     {
      "kind": "release_news",
      "strength": "supporting",
      "label": "New release or award news",
      "quote": "the world. He has crooned his way to millions more listeners alongside groups such as the Grammy-winning “8-Bit Big Band” and YouTube sensation “Postmodern Jukebox”. His 2023 album “Third Time’s",
-     "source": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978032698781158&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667815861361491&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D"
     },
     {
      "kind": "multi_night",
@@ -99,11 +76,11 @@
     }
    ],
    "evidence": [
-    "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978032698781158&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D",
+    "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1663667815861361491&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D",
     "https://www.songkick.com/concerts/43466534-benny-benack-iii-at-century-room"
    ],
    "suggestedWhy": "Benny Benack III is mid-breakout (of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/h) -- catch them in this room while you still can.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -119,14 +96,14 @@
      "strength": "strong",
      "label": "Breakout momentum",
      "quote": "of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/his vocalese rendition of \"Social Call,\" ft. Veronica Swift, which has been",
-     "source": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978094776018508&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1663668112921386801&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D"
     },
     {
      "kind": "release_news",
      "strength": "supporting",
      "label": "New release or award news",
      "quote": "the world. He has crooned his way to millions more listeners alongside groups such as the Grammy-winning “8-Bit Big Band” and YouTube sensation “Postmodern Jukebox”. His 2023 album “Third Time’s",
-     "source": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978094776018508&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D"
+     "source": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1663668112921386801&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D"
     },
     {
      "kind": "multi_night",
@@ -137,11 +114,11 @@
     }
    ],
    "evidence": [
-    "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1660978094776018508&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D",
+    "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1663668112921386801&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D",
     "https://www.songkick.com/concerts/43466535-benny-benack-iii-at-century-room"
    ],
    "suggestedWhy": "Benny Benack III is mid-breakout (of Livin’ to Do” (2020) featured the likes of bass luminary Christian McBride, achieving viral online fame w/h) -- catch them in this room while you still can.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -164,7 +141,7 @@
     "https://www.valleybarphx.com/tm-event/heat-transfer-ep-release-show-with-the-chandeliers-calle-rosa-cameron-jeong/"
    ],
    "suggestedWhy": "Heat Transfer Ep Release Show With The Chandeliers / Calle Rosa / Cameron Jeong is celebrating a new release on stage — Heat Transfer Ep Release Show With The Chandeliers / Calle Rosa / Cameron Jeong.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -187,37 +164,30 @@
     "https://www.valleybarphx.com/tm-event/super-drive-single-release-show/"
    ],
    "suggestedWhy": "Super Drive Single Release Show is celebrating a new release on stage — Super Drive Single Release Show.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
-   "link": "https://mim.org/events/david-benoit-dec-15-2026/2026-12-16/",
-   "date": "2026-12-16",
-   "title": "David Benoit",
-   "venue": "MIM Music Theater",
+   "link": "https://www.valleybarphx.com/tm-event/parole-ep-release-show-with-test-dummy-and-blonde/",
+   "date": "2027-01-15",
+   "title": "Parole Ep Release Show With Test Dummy And Blonde",
+   "venue": "Valley Bar",
    "city": "Phoenix",
-   "strength": "two supporting",
+   "strength": "strong",
    "signals": [
     {
-     "kind": "release_news",
-     "strength": "supporting",
-     "label": "New release or award news",
-     "quote": "di brings the joy and fun of A Charlie Brown Christmas to the audience. For four decades, Grammy-nominated pianist, composer, and",
-     "source": "https://mim.org/events/david-benoit-dec-15-2026/2026-12-16/"
-    },
-    {
-     "kind": "multi_night",
-     "strength": "supporting",
-     "label": "Multi-night run",
-     "source": "https://mim.org/events/david-benoit-dec-15-2026/2026-12-16/",
-     "quote": "Dates at this venue: 2026-12-15, 2026-12-16"
+     "kind": "release_show",
+     "strength": "strong",
+     "label": "Release or homecoming show",
+     "quote": "Parole Ep Release Show With Test Dummy And Blonde",
+     "source": "https://www.valleybarphx.com/tm-event/parole-ep-release-show-with-test-dummy-and-blonde/"
     }
    ],
    "evidence": [
-    "https://mim.org/events/david-benoit-dec-15-2026/2026-12-16/"
+    "https://www.valleybarphx.com/tm-event/parole-ep-release-show-with-test-dummy-and-blonde/"
    ],
-   "suggestedWhy": "David Benoit at MIM Music Theater: di brings the joy and fun of A Charlie Brown Christmas to the audience. For four decades, Grammy-nominated pia.",
-   "checked": "2026-12-14",
+   "suggestedWhy": "Parole Ep Release Show With Test Dummy And Blonde is celebrating a new release on stage — Parole Ep Release Show With Test Dummy And Blonde.",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -247,7 +217,7 @@
     "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/"
    ],
    "suggestedWhy": "Jim Brickman at MIM Music Theater: ckman’s annual holiday tour is a magical evening celebrating music, love, and family. The Grammy-nominated pia.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -277,7 +247,7 @@
     "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/"
    ],
    "suggestedWhy": "Jim Brickman at MIM Music Theater: ckman’s annual holiday tour is a magical evening celebrating music, love, and family. The Grammy-nominated pia.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "approved": false
   },
   {
@@ -307,7 +277,38 @@
     "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/"
    ],
    "suggestedWhy": "Jim Brickman at MIM Music Theater: ckman’s annual holiday tour is a magical evening celebrating music, love, and family. The Grammy-nominated pia.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
+   "approved": false
+  },
+  {
+   "link": "https://link.dice.fm/Oe6195454024",
+   "date": "2027-01-09",
+   "title": "Chuck Redd | Painting with Blue",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "strength": "two supporting",
+   "signals": [
+    {
+     "kind": "release_news",
+     "strength": "supporting",
+     "label": "New release or award news",
+     "quote": "6:30pm & 8:30pm Shows) Vibraphonist Chuck Redd performs his new album \"Painting with Blue\". Chuck Redd is well known internat",
+     "source": "https://dice.fm/event/vvpqe6-chuck-redd-painting-with-blue-9th-jan-the-century-room-tucson-tickets?_branch_match_id=1663668907896233569&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fdPNTO0NDUxNTEwMrGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAfjg%2BDOwAAAA%3D%3D"
+    },
+    {
+     "kind": "multi_night",
+     "strength": "supporting",
+     "label": "Multi-night run",
+     "source": "https://link.dice.fm/Oe6195454024",
+     "quote": "Dates at this venue: 2027-01-08, 2027-01-09"
+    }
+   ],
+   "evidence": [
+    "https://dice.fm/event/vvpqe6-chuck-redd-painting-with-blue-9th-jan-the-century-room-tucson-tickets?_branch_match_id=1663668907896233569&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fdPNTO0NDUxNTEwMrGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAfjg%2BDOwAAAA%3D%3D",
+    "https://link.dice.fm/Oe6195454024"
+   ],
+   "suggestedWhy": "Chuck Redd at The Century Room: 6:30pm & 8:30pm Shows) Vibraphonist Chuck Redd performs his new album \"Painting with Blue\". Chuck Redd is well.",
+   "checked": "2026-12-21",
    "approved": false
   }
  ]
