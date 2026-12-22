@@ -1,64 +1,6 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "events": [
-  {
-   "date": "2026-12-21",
-   "title": "Lindsey Stirling with ARKIA",
-   "venue": "Tucson Arena",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "Pop / Rock",
-   "scale": "arena",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/lindsey-stirling-tickets/tucson-arizona-tucson-arena-2026-12-21-7-pm/concert/18528295",
-   "details": {
-    "tried": "2026-12-21T21:15-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Mickey Guyton",
-   "venue": "Mesa Arts Center - Piper Repertory Theater",
-   "city": "Mesa",
-   "genre": "country",
-   "sub": "Country / Folk",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/mickey-guyton-tickets/mesa-arizona-mesa-arts-center-piper-repertory-theater-2026-12-21-7-30-pm/concert/18934291",
-   "details": {
-    "tried": "2026-12-21T21:15-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Mindi Abair’s I Can’t Wait for Christmas Tour",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "jazz",
-   "sub": "Jazz",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/mindi-abairs-i-cant-wait-for-christmas-tour-dec-20-2026/2026-12-21/1/",
-   "details": {
-    "url": "https://mim.org/events/mindi-abairs-i-cant-wait-for-christmas-tour-dec-20-2026/2026-12-21/1/",
-    "official": true,
-    "listed": "6:30 PM",
-    "checked": "2026-12-21",
-    "tried": "2026-12-21T21:15-07:00",
-    "goIf": "Go if you want a holiday show of jazz."
-   }
-  },
   {
    "date": "2026-12-22",
    "title": "Dom Flemons",
@@ -73,7 +15,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/dom-flemons-tickets/tucson-arizona-191-toole-2026-12-22-8-pm/concert/18555487",
    "details": {
-    "tried": "2026-12-21T14:10-07:00",
+    "tried": "2026-12-22T12:27-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -91,7 +33,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/Ydf79483db63",
    "details": {
-    "url": "https://dice.fm/event/g75pl2-first-round-22nd-dec-club-congress-tucson-tickets?_branch_match_id=1663667296752527677&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9MSTO3NLEwTkkyM7avK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQA2Qok7OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/g75pl2-first-round-22nd-dec-club-congress-tucson-tickets?_branch_match_id=1664003933477233589&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9MSTO3NLEwTkkyM7avK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQA2Qok7OwAAAA%3D%3D",
     "official": true,
     "doors": "7:00 PM",
     "show": "7:30 PM",
@@ -101,8 +43,8 @@
     "ages": "All ages",
     "minAge": 0,
     "about": "a monthly lineup of songwriters",
-    "checked": "2026-12-21",
-    "tried": "2026-12-21T14:10-07:00",
+    "checked": "2026-12-22",
+    "tried": "2026-12-22T12:27-07:00",
     "goIf": "Go if you want to catch a monthly lineup of songwriters — it's the earliest start in Tucson on Tuesday. Doors are at 7, but the show starts at 7:30."
    }
   },
@@ -118,7 +60,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/a-skylit-drive-tickets/tempe-arizona-tempe-improv-2026-12-23-7-30-pm/concert/18868228"
+   "link": "https://seatgeek.com/a-skylit-drive-tickets/tempe-arizona-tempe-improv-2026-12-23-7-30-pm/concert/18868228",
+   "details": {
+    "tried": "2026-12-22T12:27-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-23",
@@ -132,7 +78,19 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/dom-flemons-dec-23-2026/"
+   "link": "https://mim.org/events/dom-flemons-dec-23-2026/",
+   "details": {
+    "url": "https://mim.org/events/dom-flemons-dec-23-2026/",
+    "official": true,
+    "listed": "7:00 PM",
+    "price": {
+     "min": 33.5,
+     "text": "$33.50–44.50"
+    },
+    "checked": "2026-12-22",
+    "tried": "2026-12-22T12:27-07:00",
+    "goIf": "Go if you're in the mood for americana and folk — it's the earliest start in Phoenix on Wednesday."
+   }
   },
   {
    "date": "2026-12-23",
@@ -146,7 +104,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/k839fb535598"
+   "link": "https://link.dice.fm/k839fb535598",
+   "details": {
+    "url": "https://dice.fm/event/7d9am7-feliz-navidad-with-felz-torralba-23rd-dec-the-century-room-tucson-tickets?_branch_match_id=1664003954542543696&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B2MLZMSzI1NjW1tLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDSsxxEOwAAAA%3D%3D",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 20.0,
+     "text": "$20–30",
+     "fees": "+ fees"
+    },
+    "checked": "2026-12-22",
+    "tried": "2026-12-22T12:27-07:00"
+   }
   },
   {
    "date": "2026-12-23",
@@ -160,7 +131,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/nathan-pacheco-tickets/gilbert-arizona-higley-center-for-the-performing-arts-2026-12-23-7-30-pm/concert/18850134"
+   "link": "https://seatgeek.com/nathan-pacheco-tickets/gilbert-arizona-higley-center-for-the-performing-arts-2026-12-23-7-30-pm/concert/18850134",
+   "details": {
+    "tried": "2026-12-22T12:27-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-23",
@@ -174,7 +149,23 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Club Congress",
-   "link": "https://link.dice.fm/R9475df4dbe6"
+   "link": "https://link.dice.fm/R9475df4dbe6",
+   "details": {
+    "url": "https://dice.fm/event/x9v8gk-new-misphoria-4th-annual-holiday-show-23rd-dec-club-congress-tucson-tickets?_branch_match_id=1664003974356941429&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q%2ByNDE3TUkzSUlKNbOvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCncwMVOwAAAA%3D%3D",
+    "official": true,
+    "doors": "7:00 PM",
+    "show": "7:30 PM",
+    "price": {
+     "min": 5.0,
+     "text": "$5 adv · $20 door",
+     "fees": "+ fees"
+    },
+    "ages": "All ages",
+    "minAge": 0,
+    "checked": "2026-12-22",
+    "tried": "2026-12-22T12:27-07:00",
+    "goIf": "Go if you want a holiday show. Doors are at 7, but the show starts at 7:30."
+   }
   },
   {
    "date": "2026-12-23",
@@ -188,7 +179,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/"
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/",
+   "details": {
+    "tried": "2026-12-22T12:27-07:00",
+    "note": "date not confirmed on page"
+   }
   },
   {
    "date": "2026-12-23",
@@ -202,7 +197,17 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1968293?date=2026-12-23"
+   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1968293?date=2026-12-23",
+   "details": {
+    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/1968293?date=2026-12-23",
+    "official": true,
+    "doors": "5:00 PM",
+    "show": "6:00 PM",
+    "note": "two-drink minimum",
+    "checked": "2026-12-22",
+    "tried": "2026-12-22T12:27-07:00",
+    "goIf": "Go if you're in the mood for dance rock. Doors are at 5, but the show starts at 6."
+   }
   },
   {
    "date": "2026-12-24",
@@ -2346,6 +2351,20 @@
   },
   {
    "date": "2027-01-16",
+   "title": "Familiar Faces",
+   "venue": "Walter Studios",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "Pop / Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/familiar-faces-tickets/phoenix-arizona-walter-studios-2027-01-16-9-pm/concert/19116588"
+  },
+  {
+   "date": "2027-01-16",
    "title": "Generacion Suicida",
    "venue": "Nile Theater - Mesa",
    "city": "Mesa",
@@ -3449,6 +3468,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://www.eventbrite.com/e/united-we-dance-the-ultimate-rave-experience-ages-21-tickets-2005992920826"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "You Are Not Your Job feat. The Manor Born",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/m56d24309b2e"
   },
   {
    "date": "2027-01-23",
@@ -4557,6 +4590,20 @@
   },
   {
    "date": "2027-01-31",
+   "title": "Elias",
+   "venue": "The Rebel Lounge - Phoenix",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/elias-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-01-31-7-30-pm/concert/19116162"
+  },
+  {
+   "date": "2027-01-31",
    "title": "Merkules",
    "venue": "The Rock",
    "city": "Tucson",
@@ -5089,6 +5136,20 @@
   },
   {
    "date": "2027-02-05",
+   "title": "Phoenix Afrobeat Orchestra",
+   "venue": "The Rebel Lounge - Phoenix",
+   "city": "Phoenix",
+   "genre": "house",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/phoenix-afrobeat-orchestra-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-02-05-8-pm/concert/19116160"
+  },
+  {
+   "date": "2027-02-05",
    "title": "Polyphia with RJ Pasin and Ladrones",
    "venue": "Arizona Financial Theatre",
    "city": "Phoenix",
@@ -5313,6 +5374,20 @@
   },
   {
    "date": "2027-02-06",
+   "title": "Femmes of Rock",
+   "venue": "MIM Music Theater",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "MIM",
+   "link": "https://mim.org/events/femmes-of-rock/"
+  },
+  {
+   "date": "2027-02-06",
    "title": "Fenix Flexin",
    "venue": "Nile Theater - Mesa",
    "city": "Mesa",
@@ -5492,6 +5567,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/gem-jam-festival-tickets/tucson-arizona-pima-county-fairgrounds-2027-02-07-12-pm/music-festival/18844128"
+  },
+  {
+   "date": "2027-02-07",
+   "title": "Juanito Pascual Trio",
+   "venue": "MIM Music Theater",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "Global",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "MIM",
+   "link": "https://mim.org/events/juanito-pascual-trio/"
   },
   {
    "date": "2027-02-07",
@@ -7357,6 +7446,20 @@
   },
   {
    "date": "2027-02-25",
+   "title": "Caroline Davis",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/pfa72970586c"
+  },
+  {
+   "date": "2027-02-25",
    "title": "Dwight Yoakam",
    "venue": "Findlay Toyota Center",
    "city": "Prescott Valley",
@@ -8393,6 +8496,20 @@
   },
   {
    "date": "2027-03-05",
+   "title": "idgaFNK (21+)",
+   "venue": "Walter Studios",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/idgafnk-tickets/phoenix-arizona-walter-studios-2027-03-05-9-pm/concert/19116589"
+  },
+  {
+   "date": "2027-03-05",
    "title": "Jack & Jack",
    "venue": "The Rebel Lounge - Phoenix",
    "city": "Phoenix",
@@ -8502,6 +8619,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/comehelpglo-tickets/tucson-arizona-191-toole-2027-03-06-8-pm/concert/18761797"
+  },
+  {
+   "date": "2027-03-06",
+   "title": "Cry Cry Cry",
+   "venue": "The Rebel Lounge - Phoenix",
+   "city": "Phoenix",
+   "genre": "country",
+   "sub": "Country / Folk",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/cry-cry-cry-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-03-06-7-pm/concert/19116159"
   },
   {
    "date": "2027-03-06",
@@ -15334,6 +15465,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/goldrush-music-festival-tickets/chandler-arizona-rawhide-event-center-2027-09-11-6-pm/music-festival/19077093"
+  },
+  {
+   "date": "2027-09-17",
+   "title": "Pickin' in the Pines (3 Day Pass)",
+   "venue": "Pepsi Amphitheater",
+   "city": "Flagstaff",
+   "genre": "rock",
+   "sub": "",
+   "scale": "arena",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/pickin-in-the-pines-tickets/flagstaff-arizona-pepsi-amphitheater-2027-09-17-3-30-am/music-festival/19087386"
   }
  ]
 }
