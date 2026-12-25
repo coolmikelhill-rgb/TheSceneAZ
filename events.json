@@ -15,7 +15,7 @@
    "source": "Phoenix New Times",
    "link": "https://rhythmroom.com",
    "details": {
-    "tried": "2026-12-24T11:56-07:00",
+    "tried": "2026-12-24T20:24-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -33,7 +33,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/o83481114523",
    "details": {
-    "url": "https://dice.fm/event/dky9mg-twas-the-jam-before-christmas-24th-dec-the-century-room-tucson-tickets?_branch_match_id=1664720697746351684&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3MDaxMDQ0NDE1MravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB3Mb14OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/dky9mg-twas-the-jam-before-christmas-24th-dec-the-century-room-tucson-tickets?_branch_match_id=1664848878092893220&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3MDaxMDQ0NDE1MravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQB3Mb14OwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -45,7 +45,7 @@
     "ages": "16+",
     "minAge": 16,
     "checked": "2026-12-24",
-    "tried": "2026-12-24T11:56-07:00",
+    "tried": "2026-12-24T20:24-07:00",
     "goIf": "Go if you want a holiday show. Doors are at 6, but the show starts at 6:30."
    }
   },
@@ -63,7 +63,7 @@
    "source": "19hz",
    "link": "https://www.facebook.com/events/1558213312269475/",
    "details": {
-    "tried": "2026-12-24T11:56-07:00",
+    "tried": "2026-12-24T20:24-07:00",
     "note": "page unavailable"
    }
   },
@@ -1534,6 +1534,20 @@
    "cta": "Get Tickets",
    "source": "The Century Room",
    "link": "https://link.dice.fm/kcd2561f7aaa"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Nico Moon On The Patio",
+   "venue": "Sunbar",
+   "city": "Tempe",
+   "genre": "house",
+   "sub": "Progressive House / Indie Dance",
+   "scale": "club",
+   "price": "9pm-2am · $12.51 · 21+ · Diamond Juice",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.eventbrite.com/e/nico-moon-on-the-patio-tickets-2007017851421"
   },
   {
    "date": "2027-01-09",
@@ -5932,6 +5946,20 @@
   },
   {
    "date": "2027-02-11",
+   "title": "Ship Wrek",
+   "venue": "Maya Nightclub",
+   "city": "Scottsdale",
+   "genre": "house",
+   "sub": "Tech House / Edm",
+   "scale": "club",
+   "price": "9pm-2am · $25 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.tixr.com/groups/rhg/events/ship-wrek-219193"
+  },
+  {
+   "date": "2027-02-11",
    "title": "The Bouncing Souls with The Suicide Machines",
    "venue": "The Van Buren",
    "city": "Phoenix",
@@ -6041,6 +6069,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/chuyin-tickets/phoenix-arizona-the-van-buren-2027-02-12-8-pm/concert/19044532"
+  },
+  {
+   "date": "2027-02-12",
+   "title": "Dillon Francis",
+   "venue": "Maya Nightclub",
+   "city": "Scottsdale",
+   "genre": "techno",
+   "sub": "Moombahton / Trap",
+   "scale": "club",
+   "price": "9pm-2am · $30.76 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.tixr.com/groups/rhg/events/dillon-francis-219207"
   },
   {
    "date": "2027-02-12",
@@ -6310,6 +6352,20 @@
   },
   {
    "date": "2027-02-13",
+   "title": "Genesis",
+   "venue": "The Drop",
+   "city": "Phoenix",
+   "genre": "techno",
+   "sub": "Techno",
+   "scale": "club",
+   "price": "9pm-2am · $15-25 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://thedropphx.com/events/genesis-02-13"
+  },
+  {
+   "date": "2027-02-13",
    "title": "Hollywood Nights - A Bob Seger Experience",
    "venue": "Fox Tucson Theatre",
    "city": "Tucson",
@@ -6349,6 +6405,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/kalani-pe-a-tickets/chandler-arizona-chandler-center-for-the-arts-az-2027-02-13-7-30-pm/concert/18249641"
+  },
+  {
+   "date": "2027-02-13",
+   "title": "Know Good",
+   "venue": "Sunbar",
+   "city": "Tempe",
+   "genre": "bass",
+   "sub": "Trap / Downtempo",
+   "scale": "club",
+   "price": "9pm-2am · $26.07-2,796.58 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.tixr.com/groups/relentlessbeats/events/know-good-219417"
   },
   {
    "date": "2027-02-13",
@@ -11879,6 +11949,20 @@
    "cta": "Get Tickets",
    "source": "Crescent Ballroom",
    "link": "https://www.crescentphx.com/tm-event/szn4-i-fear-tour/"
+  },
+  {
+   "date": "2027-04-09",
+   "title": "Blossom & Lens",
+   "venue": "Sunbar",
+   "city": "Tempe",
+   "genre": "bass",
+   "sub": "Bass House / Tech House",
+   "scale": "club",
+   "price": "10pm-3am · $24.93-2,796.58 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.tixr.com/groups/relentlessbeats/events/blossom-lens-218691"
   },
   {
    "date": "2027-04-09",
