@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "events": [
   {
    "date": "2026-12-26",
@@ -15,7 +15,7 @@
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43466533-benny-benack-iii-at-century-room",
    "details": {
-    "url": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1665081553776255765&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/nvrwel-benny-benack-iii-quintet-the-prince-of-cool-26th-dec-the-century-room-tucson-tickets?_branch_match_id=1665427629711601806&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9ONDcxsEw0MjFINLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAANNNpOwAAAA%3D%3D",
     "official": true,
     "listed": "6:30 PM",
     "price": {
@@ -23,8 +23,8 @@
      "text": "$30–40",
      "fees": "+ fees"
     },
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
     "goIf": "Go if you're in the mood for swing — it's the only jazz show in Tucson on Saturday."
    }
   },
@@ -47,8 +47,8 @@
     "doors": "6:00 PM",
     "show": "7:30 PM",
     "note": "two-drink minimum",
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
     "goIf": "Go if you're in the mood for funk. Doors are at 6, but the show starts at 7:30."
    }
   },
@@ -66,7 +66,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/diamond-1-tickets/mesa-arizona-nile-theater-mesa-2026-12-26-7-30-pm/concert/19037079",
    "details": {
-    "tried": "2026-12-25T11:49-07:00",
+    "tried": "2026-12-26T10:44-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -84,7 +84,7 @@
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/dj-matty-rob-funk-disco-hip-hop-rb-electronic-house-2/",
    "details": {
-    "tried": "2026-12-25T11:49-07:00",
+    "tried": "2026-12-26T10:44-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -118,8 +118,8 @@
       "name": "Palogo"
      }
     ],
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00"
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00"
    }
   },
   {
@@ -136,7 +136,7 @@
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/ta4549f5c19d",
    "details": {
-    "url": "https://dice.fm/event/wwnvyg-late-night-w-sounds-by-posi-26th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1665081573639017968&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9JNDE1sUwzTTa0TLGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDkGOmIOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/wwnvyg-late-night-w-sounds-by-posi-26th-dec-hotel-congress-plaza-tucson-tickets?_branch_match_id=1665427653025126222&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9JNDE1sUwzTTa0TLGvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDkGOmIOwAAAA%3D%3D",
     "official": true,
     "ends": "2:00 AM",
     "listed": "10:00 PM",
@@ -145,8 +145,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00"
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00"
    }
   },
   {
@@ -170,8 +170,8 @@
      "min": 38.5,
      "text": "$38.50–54.50"
     },
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
     "goIf": "Go if you're in the mood for rock — it's the only rock show in Phoenix on Saturday."
    }
   },
@@ -194,8 +194,8 @@
     "ends": "2:00 AM",
     "listed": "9:00 PM",
     "price": {
-     "min": 35.19,
-     "text": "$35.19"
+     "min": 37.26,
+     "text": "$37.26"
     },
     "ages": "21+",
     "minAge": 21,
@@ -213,8 +213,8 @@
       "name": "Junior Bumpz"
      }
     ],
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
     "goIf": "Go if you're in the mood for glitch hop — it's the only bass music show in Phoenix on Saturday. Chmura, Duffrey and Junior Bumpz are on the bill too."
    }
   },
@@ -232,7 +232,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/Q1fb6025b09a",
    "details": {
-    "url": "https://dice.fm/event/nvr2bq-phenomena-w-walters-the-don-26th-dec-club-congress-tucson-tickets?_branch_match_id=1665081592633048166&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q80TEsyMzAyTTKwTLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCPkGsOOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/nvr2bq-phenomena-w-walters-the-don-26th-dec-club-congress-tucson-tickets?_branch_match_id=1665427672816153613&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q80TEsyMzAyTTKwTLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCPkGsOOwAAAA%3D%3D",
     "official": true,
     "ends": "2:00 AM",
     "listed": "10:00 PM",
@@ -241,8 +241,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-25",
-    "tried": "2026-12-25T11:49-07:00"
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00"
    }
   },
   {
@@ -257,7 +257,17 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2289360?date=2026-12-27"
+   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2289360?date=2026-12-27",
+   "details": {
+    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2289360?date=2026-12-27",
+    "official": true,
+    "doors": "4:00 PM",
+    "show": "5:00 PM",
+    "note": "two-drink minimum",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
+    "goIf": "Go if you're in the mood for reggae. Doors are at 4, but the show starts at 5."
+   }
   },
   {
    "date": "2026-12-27",
@@ -271,7 +281,22 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43466534-benny-benack-iii-at-century-room"
+   "link": "https://www.songkick.com/concerts/43466534-benny-benack-iii-at-century-room",
+   "details": {
+    "url": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665427693188355466&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D",
+    "official": true,
+    "ends": "9:30 PM",
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 10.0,
+     "text": "$10–15",
+     "fees": "+ fees"
+    },
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
+    "goIf": "Go if you're in the mood for swing. Doors are at 6, but the show starts at 6:30."
+   }
   },
   {
    "date": "2026-12-27",
@@ -285,7 +310,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/dirty-dozen-brass-band-tickets/tucson-arizona-la-rosa-tucson-2026-12-27-4-pm/concert/18859436"
+   "link": "https://seatgeek.com/dirty-dozen-brass-band-tickets/tucson-arizona-la-rosa-tucson-2026-12-27-4-pm/concert/18859436",
+   "details": {
+    "tried": "2026-12-26T10:44-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-27",
@@ -299,7 +328,24 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/jacob-eary-trio-plays-the-american-songbook/"
+   "link": "https://www.valleybarphx.com/tm-event/jacob-eary-trio-plays-the-american-songbook/",
+   "details": {
+    "url": "https://www.valleybarphx.com/tm-event/jacob-eary-trio-plays-the-american-songbook/",
+    "official": true,
+    "listed": "9:00 PM",
+    "free": {
+     "condition": ""
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "Jacob Eary Trio"
+     }
+    ],
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00"
+   }
   },
   {
    "date": "2026-12-27",
@@ -313,7 +359,14 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/jd211841a0fc"
+   "link": "https://link.dice.fm/jd211841a0fc",
+   "details": {
+    "url": "https://dice.fm/event/8edaw2-jazz-jam-with-max-goldschmid-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665427715357733550&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9KMTI0tDAxTDRIS7avK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQC33pnjOwAAAA%3D%3D",
+    "official": true,
+    "status": "Canceled",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00"
+   }
   },
   {
    "date": "2026-12-27",
@@ -327,7 +380,22 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/Sd072ac0246a"
+   "link": "https://link.dice.fm/Sd072ac0246a",
+   "details": {
+    "url": "https://dice.fm/event/vvpa26-juniper-djinn-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665427737899899771&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9OMTA3Skw2MDIxS7SvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQA8%2FpHQOwAAAA%3D%3D",
+    "official": true,
+    "show": "4:30 PM",
+    "doors": "4:00 PM",
+    "price": {
+     "min": 10.0,
+     "text": "$10–20",
+     "fees": "+ fees"
+    },
+    "about": "a main vocal of the group",
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
+    "goIf": "Go if you want to catch a main vocal of the group — it's the earliest start in Tucson on Sunday. Doors are at 4, but the show starts at 4:30."
+   }
   },
   {
    "date": "2026-12-27",
@@ -341,7 +409,19 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/live-from-laurel-canyon-james-and-joni/"
+   "link": "https://mim.org/events/live-from-laurel-canyon-james-and-joni/",
+   "details": {
+    "url": "https://mim.org/events/live-from-laurel-canyon-james-and-joni/",
+    "official": true,
+    "listed": "5:00 PM",
+    "price": {
+     "min": 38.5,
+     "text": "$38.50–54.50"
+    },
+    "checked": "2026-12-26",
+    "tried": "2026-12-26T10:44-07:00",
+    "goIf": "Go if you're in the mood for rock — it's the earliest start in Phoenix on Sunday."
+   }
   },
   {
    "date": "2026-12-28",
@@ -7368,6 +7448,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/hot-freaks-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-02-21-8-pm/concert/18819996"
+  },
+  {
+   "date": "2027-02-21",
+   "title": "Jeffrey Nothing",
+   "venue": "The 44 Sports Grill and Nightlife",
+   "city": "Glendale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/jeffrey-nothing-tickets/glendale-arizona-the-44-sports-grill-and-nightlife-2027-02-21-6-pm/concert/19095328"
   },
   {
    "date": "2027-02-21",
