@@ -1,184 +1,6 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "events": [
-  {
-   "date": "2026-12-27",
-   "title": "Azz Izz Band (Reggae/Latin/Worldbeat Grooves)",
-   "venue": "Westside Blues & Jazz",
-   "city": "Glendale",
-   "genre": "pop",
-   "sub": "Reggae / Worldbeat",
-   "scale": "club",
-   "price": "See listing (2-drink min)",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Westside box office",
-   "link": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2289360?date=2026-12-27",
-   "details": {
-    "url": "https://boxoffice.westsideblues.com/events/westsidebluesjazzmore/2289360?date=2026-12-27",
-    "official": true,
-    "doors": "4:00 PM",
-    "show": "5:00 PM",
-    "note": "two-drink minimum",
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00",
-    "goIf": "Go if you're in the mood for reggae. Doors are at 4, but the show starts at 5."
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Benny Benack III",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "Swing",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43466534-benny-benack-iii-at-century-room",
-   "details": {
-    "url": "https://dice.fm/event/wwn5ov-jazz-jam-with-benny-benack-iii-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665935208949281337&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81sEizSLNMMzZMNLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAFinwZOwAAAA%3D%3D",
-    "official": true,
-    "ends": "9:30 PM",
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 10.0,
-     "text": "$10–15",
-     "fees": "+ fees"
-    },
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00",
-    "goIf": "Go if you're in the mood for swing. Doors are at 6, but the show starts at 6:30."
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Dirty Dozen Brass Band",
-   "venue": "La Rosa - Tucson",
-   "city": "Tucson",
-   "genre": "hiphop",
-   "sub": "Jazz / Pop / Rock / Blues / Soul",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/dirty-dozen-brass-band-tickets/tucson-arizona-la-rosa-tucson-2026-12-27-4-pm/concert/18859436",
-   "details": {
-    "tried": "2026-12-27T20:21-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Jacob Eary Quintet Plays The American Songbook",
-   "venue": "Valley Bar",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "7:00 pm",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/jacob-eary-trio-plays-the-american-songbook/",
-   "details": {
-    "url": "https://www.valleybarphx.com/tm-event/jacob-eary-trio-plays-the-american-songbook/",
-    "official": true,
-    "listed": "9:00 PM",
-    "free": {
-     "condition": ""
-    },
-    "ages": "21+",
-    "minAge": 21,
-    "lineup": [
-     {
-      "name": "Jacob Eary Trio"
-     }
-    ],
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Jazz Jam with Max Goldschmid",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/jd211841a0fc",
-   "details": {
-    "url": "https://dice.fm/event/8edaw2-jazz-jam-with-max-goldschmid-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665935225897524226&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9KMTI0tDAxTDRIS7avK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQC33pnjOwAAAA%3D%3D",
-    "official": true,
-    "status": "Canceled",
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Juniper Djinn",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/Sd072ac0246a",
-   "details": {
-    "url": "https://dice.fm/event/vvpa26-juniper-djinn-27th-dec-the-century-room-tucson-tickets?_branch_match_id=1665935244330230737&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9OMTA3Skw2MDIxS7SvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQA8%2FpHQOwAAAA%3D%3D",
-    "official": true,
-    "show": "4:30 PM",
-    "doors": "4:00 PM",
-    "price": {
-     "min": 10.0,
-     "text": "$10–20",
-     "fees": "+ fees"
-    },
-    "about": "a main vocal of the group",
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00",
-    "goIf": "Go if you want to catch a main vocal of the group — it's the earliest start in Tucson on Sunday. Doors are at 4, but the show starts at 4:30."
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Live from Laurel Canyon",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "Rock",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/live-from-laurel-canyon-james-and-joni/",
-   "details": {
-    "url": "https://mim.org/events/live-from-laurel-canyon-james-and-joni/",
-    "official": true,
-    "listed": "5:00 PM",
-    "price": {
-     "min": 38.5,
-     "text": "$38.50–54.50"
-    },
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T20:21-07:00",
-    "goIf": "Go if you're in the mood for rock — it's the earliest start in Phoenix on Sunday."
-   }
-  },
   {
    "date": "2026-12-28",
    "title": "Benny Benack III",
@@ -193,7 +15,7 @@
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43466535-benny-benack-iii-at-century-room",
    "details": {
-    "url": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1665796031355504807&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1666227019165749545&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -202,8 +24,8 @@
      "text": "$30–40",
      "fees": "+ fees"
     },
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T11:08-07:00",
+    "checked": "2026-12-28",
+    "tried": "2026-12-28T15:41-07:00",
     "goIf": "Go if you're in the mood for swing. Doors are at 6, but the show starts at 6:30."
    }
   },
@@ -228,8 +50,8 @@
      "min": 44.5,
      "text": "$44.50–54.50"
     },
-    "checked": "2026-12-27",
-    "tried": "2026-12-27T11:08-07:00",
+    "checked": "2026-12-28",
+    "tried": "2026-12-28T15:41-07:00",
     "goIf": "Go if you're in the mood for jazz."
    }
   },
@@ -245,7 +67,15 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/"
+   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/",
+   "details": {
+    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/",
+    "official": true,
+    "listed": "6:00 PM",
+    "checked": "2026-12-28",
+    "tried": "2026-12-28T15:41-07:00",
+    "goIf": "Go if you're in the mood for pop."
+   }
   },
   {
    "date": "2026-12-29",
@@ -259,7 +89,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/live-from-laurel-canyon-tickets/tucson-arizona-la-rosa-tucson-2026-12-29-7-30-pm/concert/18859450"
+   "link": "https://seatgeek.com/live-from-laurel-canyon-tickets/tucson-arizona-la-rosa-tucson-2026-12-29-7-30-pm/concert/18859450",
+   "details": {
+    "tried": "2026-12-28T15:41-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-29",
@@ -273,7 +107,22 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/I2c56bc482cc"
+   "link": "https://link.dice.fm/I2c56bc482cc",
+   "details": {
+    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666227041367655177&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 20.0,
+     "text": "$20–30",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "checked": "2026-12-28",
+    "tried": "2026-12-28T15:41-07:00"
+   }
   },
   {
    "date": "2026-12-30",
@@ -6015,6 +5864,20 @@
   },
   {
    "date": "2027-02-12",
+   "title": "Dead Floyd - Grateful Dead and Pink Floyd Tribute",
+   "venue": "Last Exit Live",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/dead-floyd-tickets/phoenix-arizona-last-exit-live-2027-02-12-8-pm/concert/19129014"
+  },
+  {
+   "date": "2027-02-12",
    "title": "Dillon Francis",
    "venue": "Maya Nightclub",
    "city": "Scottsdale",
@@ -6964,6 +6827,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/robin-spielberg-tickets/tucson-arizona-centennial-hall-az-2027-02-19-7-30-pm/concert/18803134"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "The Gospel According to Grown Folks | A Black History Month Celebration",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/F7c3ab688951"
   },
   {
    "date": "2027-02-19",
@@ -10663,6 +10540,20 @@
   },
   {
    "date": "2027-03-23",
+   "title": "Surfing For Daisy",
+   "venue": "Last Exit Live",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/surfing-for-daisy-tickets/phoenix-arizona-last-exit-live-2027-03-23-7-30-pm/concert/19129013"
+  },
+  {
+   "date": "2027-03-23",
    "title": "Susannah Joffe",
    "venue": "The Rebel Lounge - Phoenix",
    "city": "Phoenix",
@@ -10814,6 +10705,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/all-them-witches-tickets/tucson-arizona-la-rosa-tucson-2027-03-25-7-30-pm/concert/19096386"
+  },
+  {
+   "date": "2027-03-25",
+   "title": "Kaylee Rose",
+   "venue": "Last Exit Live",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/kaylee-rose-tickets/phoenix-arizona-last-exit-live-2027-03-25-7-30-pm/concert/19129012"
   },
   {
    "date": "2027-03-25",
