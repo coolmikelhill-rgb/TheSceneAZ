@@ -1,60 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "events": [
-  {
-   "date": "2026-12-28",
-   "title": "Benny Benack III",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "Swing",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43466535-benny-benack-iii-at-century-room",
-   "details": {
-    "url": "https://dice.fm/event/ryealv-benny-benack-iii-with-the-century-jazz-orchestra-mister-bings-presents-28th-dec-the-century-room-tucson-tickets?_branch_match_id=1666321824819646910&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Y9KM0xMS05MSk2ySLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQCfj94jOwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 30.0,
-     "text": "$30–40",
-     "fees": "+ fees"
-    },
-    "checked": "2026-12-28",
-    "tried": "2026-12-28T21:58-07:00",
-    "goIf": "Go if you're in the mood for swing. Doors are at 6, but the show starts at 6:30."
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "title": "The Dirty Dozen Brass Band",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "jazz",
-   "sub": "Jazz",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/the-dirty-dozen-brass-band-dec-28-2026/",
-   "details": {
-    "url": "https://mim.org/events/the-dirty-dozen-brass-band-dec-28-2026/",
-    "official": true,
-    "listed": "7:00 PM",
-    "price": {
-     "min": 44.5,
-     "text": "$44.50–54.50"
-    },
-    "checked": "2026-12-28",
-    "tried": "2026-12-28T21:58-07:00",
-    "goIf": "Go if you're in the mood for jazz."
-   }
-  },
   {
    "date": "2026-12-29",
    "title": "Jim Brickman",
@@ -72,8 +18,8 @@
     "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/",
     "official": true,
     "listed": "6:00 PM",
-    "checked": "2026-12-28",
-    "tried": "2026-12-28T15:41-07:00",
+    "checked": "2026-12-29",
+    "tried": "2026-12-29T13:08-07:00",
     "goIf": "Go if you're in the mood for pop."
    }
   },
@@ -91,7 +37,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/live-from-laurel-canyon-tickets/tucson-arizona-la-rosa-tucson-2026-12-29-7-30-pm/concert/18859450",
    "details": {
-    "tried": "2026-12-28T15:41-07:00",
+    "tried": "2026-12-29T13:08-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -109,7 +55,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/I2c56bc482cc",
    "details": {
-    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666227041367655177&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666551095417706084&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -120,8 +66,8 @@
     },
     "ages": "16+",
     "minAge": 16,
-    "checked": "2026-12-28",
-    "tried": "2026-12-28T15:41-07:00"
+    "checked": "2026-12-29",
+    "tried": "2026-12-29T13:08-07:00"
    }
   },
   {
@@ -136,7 +82,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Van Buren",
-   "link": "https://www.ticketmaster.com/chisme-with-doknow-and-jakarta-phoenix-arizona-12-30-2026/event/1900653DDC13CAB9"
+   "link": "https://www.ticketmaster.com/chisme-with-doknow-and-jakarta-phoenix-arizona-12-30-2026/event/1900653DDC13CAB9",
+   "details": {
+    "tried": "2026-12-29T13:08-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2026-12-30",
@@ -150,7 +100,42 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "KTAR",
-   "link": "https://relentlessbeats.com/events/decadence-arizona-2026-phoenix-raceway-123026"
+   "link": "https://relentlessbeats.com/events/decadence-arizona-2026-phoenix-raceway-123026",
+   "details": {
+    "url": "https://relentlessbeats.com/events/decadence-arizona-2026-phoenix-raceway-123026",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:00 PM",
+    "price": {
+     "min": 179.99,
+     "text": "$179.99"
+    },
+    "ages": "18+",
+    "minAge": 18,
+    "lineup": [
+     {
+      "name": "A Hundred Drums"
+     },
+     {
+      "name": "Azzecca"
+     },
+     {
+      "name": "Beauz"
+     },
+     {
+      "name": "Beltran"
+     },
+     {
+      "name": "Braydon Terzo"
+     },
+     {
+      "name": "Bunt."
+     }
+    ],
+    "checked": "2026-12-29",
+    "tried": "2026-12-29T13:08-07:00",
+    "goIf": "Go if you're in the mood for NYE EDM festival. Azzecca, Beauz and Beltran are on the bill too."
+   }
   },
   {
    "date": "2026-12-30",
@@ -164,7 +149,15 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/"
+   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/",
+   "details": {
+    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/",
+    "official": true,
+    "listed": "6:00 PM",
+    "checked": "2026-12-29",
+    "tried": "2026-12-29T13:08-07:00",
+    "goIf": "Go if you're in the mood for pop — it's the earliest start in Phoenix on Wednesday."
+   }
   },
   {
    "date": "2026-12-30",
@@ -178,7 +171,22 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/k39616b97218"
+   "link": "https://link.dice.fm/k39616b97218",
+   "details": {
+    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1666551111945495303&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 30.0,
+     "text": "$30–40",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "checked": "2026-12-29",
+    "tried": "2026-12-29T13:08-07:00"
+   }
   },
   {
    "date": "2026-12-30",
@@ -192,7 +200,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/"
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/",
+   "details": {
+    "tried": "2026-12-29T13:08-07:00",
+    "note": "date not confirmed on page"
+   }
   },
   {
    "date": "2026-12-31",
@@ -811,6 +823,20 @@
    "link": "https://mim.org/events/the-earls-of-leicester/"
   },
   {
+   "date": "2027-01-06",
+   "title": "Valleyoke! Hosted By Corey Gomez",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/valleyoke-hosted-by-corey-gomez-2/"
+  },
+  {
    "date": "2027-01-07",
    "title": "93FEETOFSMOKE w/ Fats'e, smrtdeath, polearm, swords2, awesomecat2011",
    "venue": "The Rebel Lounge",
@@ -1382,6 +1408,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/peaches-christ-tickets/phoenix-arizona-the-van-buren-2027-01-10-8-pm/concert/18654113"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "Popular Underdog // Post Suns Game In The Rose Room",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "",
+   "scale": "club",
+   "price": "7:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/"
   },
   {
    "date": "2027-01-10",
@@ -2672,6 +2712,20 @@
    "link": "https://mim.org/events/tommy-castro-and-the-painkillers-jan-19-2027/"
   },
   {
+   "date": "2027-01-19",
+   "title": "Valleyoke! Hosted By Corey Gomez",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/valleyoke-hosted-by-corey-gomez-3/"
+  },
+  {
    "date": "2027-01-20",
    "title": "Always Music In The Air: A Tribute To David Lynch",
    "venue": "Crescent Ballroom",
@@ -2726,6 +2780,20 @@
    "cta": "Get Tickets",
    "source": "Club Congress",
    "link": "https://link.dice.fm/Wa53b1722c1a"
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Popular Underdog // Post Suns Game In The Rose Room",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "pop",
+   "sub": "",
+   "scale": "club",
+   "price": "9:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-4/"
   },
   {
    "date": "2027-01-20",
@@ -3118,6 +3186,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/rick-braun-tickets/tucson-arizona-fox-tucson-theatre-2027-01-22-7-30-pm/concert/18843932"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "Rock en Español 90s Legends by Rastas Retro",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/je2802a759c5"
   },
   {
    "date": "2027-01-22",
@@ -3610,6 +3692,20 @@
   },
   {
    "date": "2027-01-26",
+   "title": "First Round",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/T52d3fb17025"
+  },
+  {
+   "date": "2027-01-26",
    "title": "Legends: Keola Beamer and Henry Kapono",
    "venue": "MIM Music Theater",
    "city": "Phoenix",
@@ -4097,6 +4193,20 @@
    "cta": "Get Tickets",
    "source": "Crescent Ballroom",
    "link": "https://www.crescentphx.com/tm-event/the-trl-party-the-ultimate-2000s-throwback-party/"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "What The Dance presents : ⋆˙♱ PREACHER’S DAUGHTERS – LISBETH vs. ETHEL NIGHT ♱˙⋆",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "house",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/aefb9a0b409b"
   },
   {
    "date": "2027-01-30",
@@ -8115,6 +8225,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/the-brothers-comatose/"
+  },
+  {
+   "date": "2027-03-01",
+   "title": "The Century Jazz Orchestra feat. Danny Jonokuchi & Christian Wiggs!",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/s1c61a7827f6"
   },
   {
    "date": "2027-03-02",
@@ -15591,6 +15715,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pickin-in-the-pines-tickets/flagstaff-arizona-pepsi-amphitheater-2027-09-19-1-pm/music-festival/19078042"
+  },
+  {
+   "date": "2027-09-24",
+   "title": "Kings of Leon with Dexter and The Moonrocks",
+   "venue": "Talking Stick Resort Amphitheatre",
+   "city": "Phoenix",
+   "genre": "country",
+   "sub": "Indie / Rock / Alternative / Country",
+   "scale": "arena",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/kings-of-leon-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-09-24-7-30-pm/concert/18746672"
   }
  ]
 }
