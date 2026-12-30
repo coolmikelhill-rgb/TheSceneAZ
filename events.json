@@ -19,7 +19,7 @@
     "official": true,
     "listed": "6:00 PM",
     "checked": "2026-12-29",
-    "tried": "2026-12-29T13:08-07:00",
+    "tried": "2026-12-29T20:44-07:00",
     "goIf": "Go if you're in the mood for pop."
    }
   },
@@ -37,7 +37,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/live-from-laurel-canyon-tickets/tucson-arizona-la-rosa-tucson-2026-12-29-7-30-pm/concert/18859450",
    "details": {
-    "tried": "2026-12-29T13:08-07:00",
+    "tried": "2026-12-29T20:44-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -55,7 +55,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/I2c56bc482cc",
    "details": {
-    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666551095417706084&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666665768065065210&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -67,7 +67,7 @@
     "ages": "16+",
     "minAge": 16,
     "checked": "2026-12-29",
-    "tried": "2026-12-29T13:08-07:00"
+    "tried": "2026-12-29T20:44-07:00"
    }
   },
   {
@@ -8508,6 +8508,20 @@
   },
   {
    "date": "2027-03-04",
+   "title": "Nero's Day At Disneyland",
+   "venue": "Walter Studios",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/nero-s-day-at-disneyland-tickets/phoenix-arizona-walter-studios-2027-03-04-8-pm/concert/19050246"
+  },
+  {
+   "date": "2027-03-04",
    "title": "Sungazer w/ Button Masher at Last Exit Live",
    "venue": "Last Exit Live",
    "city": "Phoenix",
@@ -11333,6 +11347,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/declan-j-donovan/"
+  },
+  {
+   "date": "2027-04-01",
+   "title": "Silent Civilian",
+   "venue": "The Nile Underground",
+   "city": "Mesa",
+   "genre": "rock",
+   "sub": "Hard Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/silent-civilian-tickets/mesa-arizona-the-nile-underground-2027-04-01-7-30-pm/concert/19119209"
   },
   {
    "date": "2027-04-01",
