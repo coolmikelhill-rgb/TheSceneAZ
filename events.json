@@ -1,75 +1,6 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
-  {
-   "date": "2026-12-29",
-   "title": "Jim Brickman",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "pop",
-   "sub": "Pop",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/",
-   "details": {
-    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-29/1/",
-    "official": true,
-    "listed": "6:00 PM",
-    "checked": "2026-12-29",
-    "tried": "2026-12-29T20:44-07:00",
-    "goIf": "Go if you're in the mood for pop."
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Live From Laurel Canyon",
-   "venue": "La Rosa - Tucson",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/live-from-laurel-canyon-tickets/tucson-arizona-la-rosa-tucson-2026-12-29-7-30-pm/concert/18859450",
-   "details": {
-    "tried": "2026-12-29T20:44-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Tucson Jazz Institute Alumni All-Star Reunion!",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/I2c56bc482cc",
-   "details": {
-    "url": "https://dice.fm/event/vv3756-tucson-jazz-institute-alumni-all-star-reunion-29th-dec-the-century-room-tucson-tickets?_branch_match_id=1666665768065065210&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc0SjY1S0o2sTBKTravK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBxHlrqOwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 20.0,
-     "text": "$20–30",
-     "fees": "+ fees"
-    },
-    "ages": "16+",
-    "minAge": 16,
-    "checked": "2026-12-29",
-    "tried": "2026-12-29T20:44-07:00"
-   }
-  },
   {
    "date": "2026-12-30",
    "title": "Chisme With Doknow And Jakarta",
@@ -84,7 +15,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/chisme-with-doknow-and-jakarta-phoenix-arizona-12-30-2026/event/1900653DDC13CAB9",
    "details": {
-    "tried": "2026-12-29T13:08-07:00",
+    "tried": "2026-12-30T12:43-07:00",
     "note": "page unavailable"
    }
   },
@@ -107,8 +38,8 @@
     "doors": "6:00 PM",
     "show": "6:00 PM",
     "price": {
-     "min": 179.99,
-     "text": "$179.99"
+     "min": 199.99,
+     "text": "$199.99"
     },
     "ages": "18+",
     "minAge": 18,
@@ -132,8 +63,8 @@
       "name": "Bunt."
      }
     ],
-    "checked": "2026-12-29",
-    "tried": "2026-12-29T13:08-07:00",
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
     "goIf": "Go if you're in the mood for NYE EDM festival. Azzecca, Beauz and Beltran are on the bill too."
    }
   },
@@ -154,8 +85,8 @@
     "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/",
     "official": true,
     "listed": "6:00 PM",
-    "checked": "2026-12-29",
-    "tried": "2026-12-29T13:08-07:00",
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
     "goIf": "Go if you're in the mood for pop — it's the earliest start in Phoenix on Wednesday."
    }
   },
@@ -173,7 +104,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/k39616b97218",
    "details": {
-    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1666551111945495303&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1666907030859345725&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -184,8 +115,8 @@
     },
     "ages": "16+",
     "minAge": 16,
-    "checked": "2026-12-29",
-    "tried": "2026-12-29T13:08-07:00"
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00"
    }
   },
   {
@@ -202,7 +133,7 @@
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/",
    "details": {
-    "tried": "2026-12-29T13:08-07:00",
+    "tried": "2026-12-30T12:43-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -218,7 +149,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/bunt-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-31-9-pm/concert/18853656"
+   "link": "https://seatgeek.com/bunt-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-31-9-pm/concert/18853656",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -232,7 +167,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/decadence-arizona-tickets/avondale-arizona-phoenix-raceway-2026-12-31-6-pm/music-festival/18482872"
+   "link": "https://seatgeek.com/decadence-arizona-tickets/avondale-arizona-phoenix-raceway-2026-12-31-6-pm/music-festival/18482872",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -246,7 +185,17 @@
    "type": "community",
    "cta": "Event Page",
    "source": "19hz",
-   "link": "https://www.eventbrite.com/e/2004618468803"
+   "link": "https://www.eventbrite.com/e/2004618468803",
+   "details": {
+    "url": "https://www.eventbrite.com/e/down-low-nye-masquerade-ball-iii-phoenix-az-tickets-2004618468803",
+    "official": true,
+    "status": "Sold out",
+    "ends": "3:00 AM",
+    "listed": "7:00 PM",
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
+    "goIf": "Go if you're in the mood for house — it runs later than anything else in Phoenix on Thursday."
+   }
   },
   {
    "date": "2026-12-31",
@@ -260,7 +209,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Van Buren",
-   "link": "https://www.ticketmaster.com/emo-nite-at-phoenix-arizona-phoenix-arizona-12-31-2026/event/19006566DBA98596"
+   "link": "https://www.ticketmaster.com/emo-nite-at-phoenix-arizona-phoenix-arizona-12-31-2026/event/19006566DBA98596",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2026-12-31",
@@ -274,7 +227,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://app.promotix.com/events/details/Euphoria-Presents--Slang-Dogs-NYE--27-tickets"
+   "link": "https://app.promotix.com/events/details/Euphoria-Presents--Slang-Dogs-NYE--27-tickets",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "artist not found on page"
+   }
   },
   {
    "date": "2026-12-31",
@@ -288,7 +245,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/fayuca-tickets/tempe-arizona-yucca-tap-room-2026-12-31-8-pm/concert/18730595"
+   "link": "https://seatgeek.com/fayuca-tickets/tempe-arizona-yucca-tap-room-2026-12-31-8-pm/concert/18730595",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -302,7 +263,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/house-party-rave-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-31-10-pm/concert/18666338"
+   "link": "https://seatgeek.com/house-party-rave-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-31-10-pm/concert/18666338",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -316,7 +281,15 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/"
+   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/",
+   "details": {
+    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/",
+    "official": true,
+    "listed": "6:00 PM",
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
+    "goIf": "Go if you're in the mood for pop — it's the only pop show in Phoenix on Thursday."
+   }
   },
   {
    "date": "2026-12-31",
@@ -330,7 +303,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://tixr.com/e/217959"
+   "link": "https://tixr.com/e/217959",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2026-12-31",
@@ -344,7 +321,33 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse"
+   "link": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse",
+   "details": {
+    "url": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse",
+    "official": true,
+    "ends": "2:30 AM",
+    "listed": "9:00 PM",
+    "price": {
+     "min": 66.24,
+     "text": "$66.24"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "Mindchatter"
+     },
+     {
+      "name": "Jocy"
+     },
+     {
+      "name": "Peter Blick"
+     }
+    ],
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
+    "goIf": "Go if you're in the mood for downtempo house — it runs later than anything else in Phoenix on Thursday. Jocy and Peter Blick are on the bill too."
+   }
   },
   {
    "date": "2026-12-31",
@@ -358,7 +361,11 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Phoenix New Times",
-   "link": "https://rhythmroom.com"
+   "link": "https://rhythmroom.com",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -372,7 +379,19 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/H2f9eb720383"
+   "link": "https://link.dice.fm/H2f9eb720383",
+   "details": {
+    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1666907049116913045&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
+    "official": true,
+    "doors": "6:00 PM",
+    "show": "6:30 PM",
+    "price": {
+     "min": 42.06,
+     "text": "$42.06"
+    },
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00"
+   }
   },
   {
    "date": "2026-12-31",
@@ -386,7 +405,14 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets"
+   "link": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
+   "details": {
+    "url": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
+    "official": true,
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00",
+    "goIf": "Go if you're in the mood for progressive house."
+   }
   },
   {
    "date": "2026-12-31",
@@ -400,7 +426,42 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/playboy-manbaby-tickets/phoenix-arizona-crescent-ballroom-2026-12-31-7-30-pm/concert/18990940"
+   "link": "https://seatgeek.com/playboy-manbaby-tickets/phoenix-arizona-crescent-ballroom-2026-12-31-7-30-pm/concert/18990940",
+   "details": {
+    "url": "https://www.crescentphx.com/tm-event/new-years-eve-2027-with-playboy-manbaby-and-friends/",
+    "official": true,
+    "doors": "7:00 PM",
+    "show": "7:30 PM",
+    "price": {
+     "min": 25.0,
+     "text": "$25 adv · $30 door",
+     "fees": "+ fees"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "Playboy Manbaby"
+     },
+     {
+      "name": "Treasure Mammal"
+     },
+     {
+      "name": "Diva Bleach"
+     },
+     {
+      "name": "Sundressed"
+     },
+     {
+      "name": "Spaceman Bob"
+     },
+     {
+      "name": "Bethany Home"
+     }
+    ],
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00"
+   }
   },
   {
    "date": "2026-12-31",
@@ -414,7 +475,11 @@
    "type": "community",
    "cta": "Event Page",
    "source": "19hz",
-   "link": "https://frakturedphoenix.com/l/nye-2026-fb-event"
+   "link": "https://frakturedphoenix.com/l/nye-2026-fb-event",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "venue 'Location TBA' not found on page"
+   }
   },
   {
    "date": "2026-12-31",
@@ -428,7 +493,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/the-allman-betts-band-tickets/tucson-arizona-fox-tucson-theatre-2026-12-31-8-pm/concert/18843917"
+   "link": "https://seatgeek.com/the-allman-betts-band-tickets/tucson-arizona-fox-tucson-theatre-2026-12-31-8-pm/concert/18843917",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2026-12-31",
@@ -442,7 +511,38 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/valley-bars-5th-annual-nye-block-party/"
+   "link": "https://www.valleybarphx.com/tm-event/valley-bars-5th-annual-nye-block-party/",
+   "details": {
+    "url": "https://www.valleybarphx.com/tm-event/valley-bars-5th-annual-nye-block-party/",
+    "official": true,
+    "listed": "8:00 PM",
+    "price": {
+     "min": 35.0,
+     "text": "$35"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "NYE Block Party"
+     },
+     {
+      "name": "Dj Pootiecat"
+     },
+     {
+      "name": "Dj Acronym"
+     },
+     {
+      "name": "EarthSurfaceOpen",
+      "about": "a Phoenix based DJ"
+     },
+     {
+      "name": "DJ Soy.Reco"
+     }
+    ],
+    "checked": "2026-12-30",
+    "tried": "2026-12-30T12:43-07:00"
+   }
   },
   {
    "date": "2026-12-31",
@@ -456,7 +556,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/yachtley-crew-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-31-9-pm/concert/18931363"
+   "link": "https://seatgeek.com/yachtley-crew-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-31-9-pm/concert/18931363",
+   "details": {
+    "tried": "2026-12-30T12:43-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-01",
@@ -1604,6 +1708,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/rhonda-vincent-and-the-rage/"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Shane Mauss",
+   "venue": "Walter Studios",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shane-mauss-tickets/phoenix-arizona-walter-studios-2027-01-14-7-30-pm/concert/19135794"
   },
   {
    "date": "2027-01-14",
@@ -3021,6 +3139,20 @@
   },
   {
    "date": "2027-01-22",
+   "title": "Dance X Decade - New Wave Through The Decades",
+   "venue": "Crescent Ballroom",
+   "city": "Phoenix",
+   "genre": "house",
+   "sub": "",
+   "scale": "club",
+   "price": "7:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Crescent Ballroom",
+   "link": "https://www.crescentphx.com/tm-event/dance-x-decade-new-wave-through-the-decades/"
+  },
+  {
+   "date": "2027-01-22",
    "title": "Dj Boomer // Soul / Funk / World / Hip-Hop",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -3636,6 +3768,20 @@
   },
   {
    "date": "2027-01-24",
+   "title": "Fuck It Fifties Club Launch Party",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/r4fbe2d7fcb6"
+  },
+  {
+   "date": "2027-01-24",
    "title": "Jazz Jam with Max Goldschmid",
    "venue": "The Century Room",
    "city": "Tucson",
@@ -3815,6 +3961,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-frontmen-tickets/phoenix-arizona-the-mim-musical-instrument-museum-2027-01-27-7-pm/concert/19119171"
+  },
+  {
+   "date": "2027-01-27",
+   "title": "The Hot Club of Tucson | Hot Jazz Wednesday",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/n13373ddf372"
   },
   {
    "date": "2027-01-27",
@@ -5568,6 +5728,20 @@
   },
   {
    "date": "2027-02-08",
+   "title": "The Century Jazz Orchestra featuring Alex Weitz",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/nc89476be8fa"
+  },
+  {
+   "date": "2027-02-08",
    "title": "The Hip Abduction with Surf Hat",
    "venue": "The Van Buren",
    "city": "Phoenix",
@@ -6086,6 +6260,20 @@
   },
   {
    "date": "2027-02-12",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-12-7-pm/concert/18859426"
+  },
+  {
+   "date": "2027-02-12",
    "title": "Snoop Dogg w/ T-Pain",
    "venue": "WM Phoenix Open Birds Nest",
    "city": "Scottsdale",
@@ -6366,6 +6554,20 @@
   },
   {
    "date": "2027-02-13",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-13-7-pm/concert/18859423"
+  },
+  {
+   "date": "2027-02-13",
    "title": "Sunny Sweeney Acoustic Duo",
    "venue": "Plaza Stage",
    "city": "Tucson",
@@ -6461,6 +6663,20 @@
    "cta": "Event Info",
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43438902-northlane-at-nile-theater"
+  },
+  {
+   "date": "2027-02-14",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-14-2-pm/concert/18859427"
   },
   {
    "date": "2027-02-14",
@@ -6940,6 +7156,20 @@
   },
   {
    "date": "2027-02-19",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-19-7-pm/concert/18859424"
+  },
+  {
+   "date": "2027-02-19",
    "title": "The Gospel According to Grown Folks | A Black History Month Celebration",
    "venue": "The Century Room",
    "city": "Tucson",
@@ -7192,6 +7422,20 @@
   },
   {
    "date": "2027-02-20",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-20-7-pm/concert/18859428"
+  },
+  {
+   "date": "2027-02-20",
    "title": "The Wailin' Jennys",
    "venue": "Chandler Center for the Arts - AZ",
    "city": "Chandler",
@@ -7273,6 +7517,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/raye-zaragoza/"
+  },
+  {
+   "date": "2027-02-21",
+   "title": "Shrek Jr.",
+   "venue": "Stagebrush Theater",
+   "city": "Scottsdale",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/shrek-the-musical-jr-tickets/scottsdale-arizona-stagebrush-theater-2027-02-21-2-pm/concert/18859425"
   },
   {
    "date": "2027-02-21",
@@ -8113,6 +8371,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/david-russell-tickets/tucson-arizona-crowder-hall-2027-02-28-3-pm/music-festival/18811936"
+  },
+  {
+   "date": "2027-02-28",
+   "title": "Eliana Joy",
+   "venue": "The Century Room",
+   "city": "Tucson",
+   "genre": "jazz",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "The Century Room",
+   "link": "https://link.dice.fm/O952729d5937"
   },
   {
    "date": "2027-02-28",
