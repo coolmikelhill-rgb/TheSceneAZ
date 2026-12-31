@@ -15,7 +15,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/chisme-with-doknow-and-jakarta-phoenix-arizona-12-30-2026/event/1900653DDC13CAB9",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-30T20:53-07:00",
     "note": "page unavailable"
    }
   },
@@ -64,7 +64,7 @@
      }
     ],
     "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-30T20:53-07:00",
     "goIf": "Go if you're in the mood for NYE EDM festival. Azzecca, Beauz and Beltran are on the bill too."
    }
   },
@@ -86,7 +86,7 @@
     "official": true,
     "listed": "6:00 PM",
     "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-30T20:53-07:00",
     "goIf": "Go if you're in the mood for pop — it's the earliest start in Phoenix on Wednesday."
    }
   },
@@ -104,7 +104,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/k39616b97218",
    "details": {
-    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1666907030859345725&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1667030557901951243&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -116,7 +116,7 @@
     "ages": "16+",
     "minAge": 16,
     "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00"
+    "tried": "2026-12-30T20:53-07:00"
    }
   },
   {
@@ -133,7 +133,7 @@
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-30T20:53-07:00",
     "note": "date not confirmed on page"
    }
   },
@@ -998,6 +998,20 @@
   },
   {
    "date": "2027-01-07",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-2/"
+  },
+  {
+   "date": "2027-01-07",
    "title": "Lucky Devils Band",
    "venue": "Club Congress",
    "city": "Tucson",
@@ -1680,6 +1694,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/jeremy-jordan-tickets/scottsdale-arizona-highlands-church-1-2027-01-14-7-30-pm/concert/18748980"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-3/"
   },
   {
    "date": "2027-01-14",
@@ -3013,6 +3041,20 @@
   },
   {
    "date": "2027-01-21",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-4/"
+  },
+  {
+   "date": "2027-01-21",
    "title": "Paul Opocensky Project – The Joy of Being Unemployed Winter Tour Live @ Hotel Congress Plaza",
    "venue": "Plaza Stage",
    "city": "Tucson",
@@ -4062,6 +4104,20 @@
   },
   {
    "date": "2027-01-28",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-5/"
+  },
+  {
+   "date": "2027-01-28",
    "title": "Ron Carter",
    "venue": "Rialto Theatre",
    "city": "Tucson",
@@ -5042,6 +5098,20 @@
   },
   {
    "date": "2027-02-04",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-6/"
+  },
+  {
+   "date": "2027-02-04",
    "title": "Lee Lambert Quintet | Celebrating New Orleans’ Composers",
    "venue": "The Century Room",
    "city": "Tucson",
@@ -5994,6 +6064,20 @@
   },
   {
    "date": "2027-02-11",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-7/"
+  },
+  {
+   "date": "2027-02-11",
    "title": "Naethan Apollo",
    "venue": "Nile Theater",
    "city": "Mesa",
@@ -6887,6 +6971,20 @@
    "cta": "Event Info",
    "source": "Songkick",
    "link": "https://www.songkick.com/concerts/43438436-jose-james-at-century-room"
+  },
+  {
+   "date": "2027-02-18",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-8/"
   },
   {
    "date": "2027-02-18",
@@ -7828,6 +7926,20 @@
   },
   {
    "date": "2027-02-25",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-9/"
+  },
+  {
+   "date": "2027-02-25",
    "title": "Mc4D",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -8766,6 +8878,20 @@
   },
   {
    "date": "2027-03-04",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-10/"
+  },
+  {
+   "date": "2027-03-04",
    "title": "Masters of Hawaiian Music",
    "venue": "MIM Music Theater",
    "city": "Phoenix",
@@ -9550,6 +9676,20 @@
   },
   {
    "date": "2027-03-11",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-11/"
+  },
+  {
+   "date": "2027-03-11",
    "title": "Leslie Odom Jr.",
    "venue": "Mesa Arts Center - Ikeda Theater",
    "city": "Mesa",
@@ -10289,6 +10429,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/international-guitar-night-tickets/tucson-arizona-fox-tucson-theatre-2027-03-18-7-30-pm/concert/18843927"
+  },
+  {
+   "date": "2027-03-18",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-12/"
   },
   {
    "date": "2027-03-18",
@@ -11132,6 +11286,20 @@
   },
   {
    "date": "2027-03-25",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-13/"
+  },
+  {
+   "date": "2027-03-25",
    "title": "Letters To Lions: North American Tour 2027",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -11619,6 +11787,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/declan-j-donovan/"
+  },
+  {
+   "date": "2027-04-01",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-14/"
   },
   {
    "date": "2027-04-01",
@@ -12207,6 +12389,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/country-thunder-tickets/florence-arizona-canyon-moon-ranch-2027-04-08-3-30-am/music-festival/18259553"
+  },
+  {
+   "date": "2027-04-08",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-15/"
   },
   {
    "date": "2027-04-08",
@@ -12812,6 +13008,20 @@
   },
   {
    "date": "2027-04-15",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-16/"
+  },
+  {
+   "date": "2027-04-15",
    "title": "Lsdream",
    "venue": "The Van Buren",
    "city": "Phoenix",
@@ -13316,6 +13526,20 @@
   },
   {
    "date": "2027-04-22",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-17/"
+  },
+  {
+   "date": "2027-04-22",
    "title": "Matthew Morrison",
    "venue": "Fox Tucson Theatre",
    "city": "Tucson",
@@ -13663,6 +13887,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/jhene-aiko-tickets/phoenix-arizona-mortgage-matchup-center-2027-04-29-7-30-pm/concert/18783904"
+  },
+  {
+   "date": "2027-04-29",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-18/"
   },
   {
    "date": "2027-04-29",
@@ -14212,6 +14450,20 @@
   },
   {
    "date": "2027-05-06",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-19/"
+  },
+  {
+   "date": "2027-05-06",
    "title": "Luka Sulic",
    "venue": "Mesa Arts Center - Ikeda Theater",
    "city": "Mesa",
@@ -14433,6 +14685,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/karla-bonoff/2027-05-13/"
+  },
+  {
+   "date": "2027-05-13",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-20/"
   },
   {
    "date": "2027-05-13",
@@ -14758,6 +15024,20 @@
   },
   {
    "date": "2027-05-20",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-21/"
+  },
+  {
+   "date": "2027-05-20",
    "title": "Niall Horan",
    "venue": "Mortgage Matchup Center",
    "city": "Phoenix",
@@ -14911,6 +15191,20 @@
    "link": "https://www.crescentphx.com/tm-event/john-michael-howell-the-poet-tour/"
   },
   {
+   "date": "2027-05-27",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-22/"
+  },
+  {
    "date": "2027-05-28",
    "title": "Float Friday'S",
    "venue": "Maya Day & Nightclub",
@@ -14993,6 +15287,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/phil-vassar-tickets/phoenix-arizona-the-mim-musical-instrument-museum-2027-06-02-8-30-pm/concert/19072015"
+  },
+  {
+   "date": "2027-06-03",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-23/"
   },
   {
    "date": "2027-06-03",
@@ -15107,6 +15415,20 @@
    "link": "https://www.ticketmaster.com/event/19006583B55E5F98"
   },
   {
+   "date": "2027-06-10",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-24/"
+  },
+  {
    "date": "2027-06-11",
    "title": "Jazzbird Nights: Hope Morgan",
    "venue": "Ravenscroft Jazzbird Lounge",
@@ -15161,6 +15483,20 @@
    "cta": "Get Tickets",
    "source": "KTAR",
    "link": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E"
+  },
+  {
+   "date": "2027-06-17",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-25/"
   },
   {
    "date": "2027-06-17",
@@ -15273,6 +15609,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/third-eye-blind-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-22-6-15-pm/concert/19030872"
+  },
+  {
+   "date": "2027-06-24",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-26/"
   },
   {
    "date": "2027-06-25",
@@ -15415,6 +15765,20 @@
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-07-01-7-30-pm/concert/18899415"
   },
   {
+   "date": "2027-07-01",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-27/"
+  },
+  {
    "date": "2027-07-02",
    "title": "Alison Wonderland",
    "venue": "Arizona Broadway Theatre",
@@ -15497,6 +15861,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-07-08-2-pm/concert/18899435"
+  },
+  {
+   "date": "2027-07-08",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-28/"
   },
   {
    "date": "2027-07-09",
@@ -15583,6 +15961,20 @@
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-07-15-2-pm/concert/18899446"
   },
   {
+   "date": "2027-07-15",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-29/"
+  },
+  {
    "date": "2027-07-16",
    "title": "Alison Wonderland",
    "venue": "Arizona Broadway Theatre",
@@ -15651,6 +16043,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-07-22-7-30-pm/concert/18899459"
+  },
+  {
+   "date": "2027-07-22",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-30/"
   },
   {
    "date": "2027-07-23",
@@ -15751,6 +16157,20 @@
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-07-29-7-30-pm/concert/18899481"
   },
   {
+   "date": "2027-07-29",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-31/"
+  },
+  {
    "date": "2027-07-30",
    "title": "Alison Wonderland",
    "venue": "Arizona Broadway Theatre",
@@ -15793,6 +16213,20 @@
    "link": "https://seatgeek.com/alison-wonderland-tickets/peoria-arizona-arizona-broadway-theatre-2027-08-01-2-pm/concert/18899496"
   },
   {
+   "date": "2027-08-05",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-32/"
+  },
+  {
    "date": "2027-08-08",
    "title": "King Gizzard & The Lizard Wizard",
    "venue": "Pepsi Amphitheater",
@@ -15805,6 +16239,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/king-gizzard-the-lizard-wizard-tickets/flagstaff-arizona-pepsi-amphitheater-2027-08-08-7-pm/concert/18755369"
+  },
+  {
+   "date": "2027-08-12",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-33/"
   },
   {
    "date": "2027-08-15",
@@ -15863,6 +16311,20 @@
    "link": "https://seatgeek.com/fall-out-boy-tickets/phoenix-arizona-chase-field-2027-08-19-5-30-pm/concert/18753432"
   },
   {
+   "date": "2027-08-19",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-34/"
+  },
+  {
    "date": "2027-08-20",
    "title": "Foo Fighters with The Black Crowes and Bully",
    "venue": "Chase Field",
@@ -15891,6 +16353,34 @@
    "link": "https://seatgeek.com/los-tucanes-de-tijuana-tickets/somerton-arizona-cocopah-casino-2027-08-21-8-pm/concert/18854481"
   },
   {
+   "date": "2027-08-26",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-35/"
+  },
+  {
+   "date": "2027-09-02",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-36/"
+  },
+  {
    "date": "2027-09-08",
    "title": "Dermot Kennedy (Rescheduled from 10/21/26)",
    "venue": "Arizona Financial Theatre",
@@ -15903,6 +16393,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/dermot-kennedy-tickets/phoenix-arizona-arizona-financial-theatre-2027-09-08-7-30-pm/concert/18147772"
+  },
+  {
+   "date": "2027-09-09",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-37/"
   },
   {
    "date": "2027-09-10",
@@ -15945,6 +16449,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/goldrush-music-festival-tickets/chandler-arizona-rawhide-event-center-2027-09-11-6-pm/music-festival/19077093"
+  },
+  {
+   "date": "2027-09-16",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-38/"
   },
   {
    "date": "2027-09-17",
@@ -16015,6 +16533,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pickin-in-the-pines-tickets/flagstaff-arizona-pepsi-amphitheater-2027-09-19-1-pm/music-festival/19078042"
+  },
+  {
+   "date": "2027-09-23",
+   "title": "Latin Night With Dj Reco",
+   "venue": "Valley Bar",
+   "city": "Phoenix",
+   "genre": "world",
+   "sub": "",
+   "scale": "club",
+   "price": "10:00 pm",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Valley Bar",
+   "link": "https://www.valleybarphx.com/tm-event/latin-night-with-dj-reco-39/"
   },
   {
    "date": "2027-09-24",
