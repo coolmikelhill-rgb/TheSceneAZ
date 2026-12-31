@@ -1,142 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "events": [
-  {
-   "date": "2026-12-30",
-   "title": "Chisme With Doknow And Jakarta",
-   "venue": "The Van Buren",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Van Buren",
-   "link": "https://www.ticketmaster.com/chisme-with-doknow-and-jakarta-phoenix-arizona-12-30-2026/event/1900653DDC13CAB9",
-   "details": {
-    "tried": "2026-12-30T20:53-07:00",
-    "note": "page unavailable"
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Decadence Arizona 2026 (2 days)",
-   "venue": "Phoenix Raceway",
-   "city": "Avondale",
-   "genre": "house",
-   "sub": "NYE EDM Festival",
-   "scale": "arena",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "KTAR",
-   "link": "https://relentlessbeats.com/events/decadence-arizona-2026-phoenix-raceway-123026",
-   "details": {
-    "url": "https://relentlessbeats.com/events/decadence-arizona-2026-phoenix-raceway-123026",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:00 PM",
-    "price": {
-     "min": 199.99,
-     "text": "$199.99"
-    },
-    "ages": "18+",
-    "minAge": 18,
-    "lineup": [
-     {
-      "name": "A Hundred Drums"
-     },
-     {
-      "name": "Azzecca"
-     },
-     {
-      "name": "Beauz"
-     },
-     {
-      "name": "Beltran"
-     },
-     {
-      "name": "Braydon Terzo"
-     },
-     {
-      "name": "Bunt."
-     }
-    ],
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T20:53-07:00",
-    "goIf": "Go if you're in the mood for NYE EDM festival. Azzecca, Beauz and Beltran are on the bill too."
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Jim Brickman",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "pop",
-   "sub": "Pop",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/",
-   "details": {
-    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-30/1/",
-    "official": true,
-    "listed": "6:00 PM",
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T20:53-07:00",
-    "goIf": "Go if you're in the mood for pop — it's the earliest start in Phoenix on Wednesday."
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "title": "One Last Fling | New Year’s Eve Eve with Liz Cracchiolo & Benny Benack III",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/k39616b97218",
-   "details": {
-    "url": "https://dice.fm/event/vvpmeg-one-last-fling-new-years-eve-eve-with-liz-cracchiolo-benny-benack-iii-30th-dec-the-century-room-tucson-tickets?_branch_match_id=1667030557901951243&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82tjQzNEuyNDcytLCvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAZDpgoOwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 30.0,
-     "text": "$30–40",
-     "fees": "+ fees"
-    },
-    "ages": "16+",
-    "minAge": 16,
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T20:53-07:00"
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Popular Underdog // Post Suns Game In The Rose Room",
-   "venue": "Valley Bar",
-   "city": "Phoenix",
-   "genre": "pop",
-   "sub": "",
-   "scale": "club",
-   "price": "9:00 PM",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-3/",
-   "details": {
-    "tried": "2026-12-30T20:53-07:00",
-    "note": "date not confirmed on page"
-   }
-  },
   {
    "date": "2026-12-31",
    "title": "Bunt. (21+)",
@@ -151,7 +15,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/bunt-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-31-9-pm/concert/18853656",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -169,7 +33,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/decadence-arizona-tickets/avondale-arizona-phoenix-raceway-2026-12-31-6-pm/music-festival/18482872",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -192,8 +56,8 @@
     "status": "Sold out",
     "ends": "3:00 AM",
     "listed": "7:00 PM",
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00",
     "goIf": "Go if you're in the mood for house — it runs later than anything else in Phoenix on Thursday."
    }
   },
@@ -211,7 +75,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/emo-nite-at-phoenix-arizona-phoenix-arizona-12-31-2026/event/19006566DBA98596",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "page unavailable"
    }
   },
@@ -229,7 +93,7 @@
    "source": "19hz",
    "link": "https://app.promotix.com/events/details/Euphoria-Presents--Slang-Dogs-NYE--27-tickets",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "artist not found on page"
    }
   },
@@ -247,7 +111,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/fayuca-tickets/tempe-arizona-yucca-tap-room-2026-12-31-8-pm/concert/18730595",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -265,7 +129,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/house-party-rave-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-31-10-pm/concert/18666338",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -286,8 +150,8 @@
     "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/",
     "official": true,
     "listed": "6:00 PM",
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00",
     "goIf": "Go if you're in the mood for pop — it's the only pop show in Phoenix on Thursday."
    }
   },
@@ -305,7 +169,7 @@
    "source": "19hz",
    "link": "https://tixr.com/e/217959",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "page unavailable"
    }
   },
@@ -328,8 +192,8 @@
     "ends": "2:30 AM",
     "listed": "9:00 PM",
     "price": {
-     "min": 66.24,
-     "text": "$66.24"
+     "min": 71.41,
+     "text": "$71.41"
     },
     "ages": "21+",
     "minAge": 21,
@@ -344,8 +208,8 @@
       "name": "Peter Blick"
      }
     ],
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00",
     "goIf": "Go if you're in the mood for downtempo house — it runs later than anything else in Phoenix on Thursday. Jocy and Peter Blick are on the bill too."
    }
   },
@@ -363,7 +227,7 @@
    "source": "Phoenix New Times",
    "link": "https://rhythmroom.com",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -381,7 +245,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/H2f9eb720383",
    "details": {
-    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1666907049116913045&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1667273289385543881&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -389,8 +253,8 @@
      "min": 42.06,
      "text": "$42.06"
     },
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00"
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
    }
   },
   {
@@ -409,8 +273,8 @@
    "details": {
     "url": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
     "official": true,
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00",
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00",
     "goIf": "Go if you're in the mood for progressive house."
    }
   },
@@ -459,8 +323,8 @@
       "name": "Bethany Home"
      }
     ],
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00"
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
    }
   },
   {
@@ -477,7 +341,7 @@
    "source": "19hz",
    "link": "https://frakturedphoenix.com/l/nye-2026-fb-event",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "venue 'Location TBA' not found on page"
    }
   },
@@ -495,7 +359,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-allman-betts-band-tickets/tucson-arizona-fox-tucson-theatre-2026-12-31-8-pm/concert/18843917",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -540,8 +404,8 @@
       "name": "DJ Soy.Reco"
      }
     ],
-    "checked": "2026-12-30",
-    "tried": "2026-12-30T12:43-07:00"
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
    }
   },
   {
@@ -558,7 +422,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/yachtley-crew-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-31-9-pm/concert/18931363",
    "details": {
-    "tried": "2026-12-30T12:43-07:00",
+    "tried": "2026-12-31T12:59-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -574,7 +438,14 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Club Congress",
-   "link": "https://link.dice.fm/xe575f267121"
+   "link": "https://link.dice.fm/xe575f267121",
+   "details": {
+    "url": "https://dice.fm/event/vv392l-late-night-w-sounds-by-posi-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667273307767650124&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a9INTU3TTMyMzc0MrSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4uLJ0OwAAAA%3D%3D",
+    "official": true,
+    "status": "Canceled",
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
+   }
   },
   {
    "date": "2027-01-01",
@@ -588,7 +459,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Plaza Stage",
-   "link": "https://link.dice.fm/wbc452cc2ad3"
+   "link": "https://link.dice.fm/wbc452cc2ad3",
+   "details": {
+    "url": "https://dice.fm/event/ekorx6-ritmo-con-dj-osman-1st-jan-hotel-congress-plaza-tucson-tickets?_branch_match_id=1667273327292138228&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9PSjYxNUpONkpMMbavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDk5iV8OwAAAA%3D%3D",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "10:00 PM",
+    "free": {
+     "condition": ""
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
+   }
   },
   {
    "date": "2027-01-01",
@@ -602,7 +486,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Club Congress",
-   "link": "https://link.dice.fm/W78e40fc3419"
+   "link": "https://link.dice.fm/W78e40fc3419",
+   "details": {
+    "url": "https://dice.fm/event/okev7m-room-service-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667273345117318231&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q83t0g1MUhLNjYxtLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDJ%2FavuOwAAAA%3D%3D",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "10:00 PM",
+    "free": {
+     "condition": ""
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "checked": "2026-12-31",
+    "tried": "2026-12-31T12:59-07:00"
+   }
   },
   {
    "date": "2027-01-01",
@@ -616,7 +513,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://www.tixr.com/groups/roosevelt/events/will-clarke-216796"
+   "link": "https://www.tixr.com/groups/roosevelt/events/will-clarke-216796",
+   "details": {
+    "tried": "2026-12-31T12:59-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2027-01-01",
@@ -630,7 +531,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-01-7-30-pm/concert/18758982"
+   "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-01-7-30-pm/concert/18758982",
+   "details": {
+    "tried": "2026-12-31T12:59-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-02",
@@ -743,6 +648,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://wl.eventim.us/event/mindchatter-dj-set/706845?afflky=LaRosaTucson"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Nxsty Popup Takeover Event (Free)",
+   "venue": "Casa Amigos Tacos + Tequila",
+   "city": "Scottsdale",
+   "genre": "bass",
+   "sub": "Trap",
+   "scale": "club",
+   "price": "9pm-2am · Word Of Mouth Collective Az",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://posh.vip/e/nxsty-popup-event-free"
   },
   {
    "date": "2027-01-02",
@@ -1039,6 +958,20 @@
    "link": "https://seatgeek.com/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-tickets/flagstaff-arizona-the-orpheum-theater-flagstaff-2027-01-07-7-30-pm/concert/18844540"
   },
   {
+   "date": "2027-01-07",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Z864648e14e2"
+  },
+  {
    "date": "2027-01-08",
    "title": "Al Jardine and the Pet Sounds Band",
    "venue": "MIM Music Theater",
@@ -1051,6 +984,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/al-jardine-and-the-pet-sounds-band/2027-01-08/"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Altitude: Drawfour / Daddy Garfield / Spinetruck / Marceline Steel / Techno Kitty B2B Dejafoo / Bubblegirl / B4rbie Gal",
+   "venue": "Casa Amigos",
+   "city": "Scottsdale",
+   "genre": "house",
+   "sub": "Edm",
+   "scale": "club",
+   "price": "7pm-2am · free · 21+ · Word Of Mouth, Rave Safe, Ravesnearyou, Vixen House",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://posh.vip/e/altitude"
   },
   {
    "date": "2027-01-08",
@@ -1264,6 +1211,20 @@
   },
   {
    "date": "2027-01-08",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/h38c69946afd"
+  },
+  {
+   "date": "2027-01-08",
    "title": "Robag Wruhme (Pampa, Germany) w/ Floris & Eli",
    "venue": "Walter Where?House",
    "city": "Phoenix",
@@ -1275,6 +1236,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://wl.eventim.us/event/robag-wruhme-pampa-germany-free-before-1030-w-rsvp/712455?afflky=WalterWhereHouse"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/b58f94b9604e"
   },
   {
    "date": "2027-01-08",
@@ -1456,6 +1431,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://www.eventbrite.com/e/nico-moon-on-the-patio-tickets-2007017851421"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/ff30715ba5c7"
   },
   {
    "date": "2027-01-09",
@@ -2019,6 +2008,34 @@
   },
   {
    "date": "2027-01-15",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Ube54b3469ac"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/U40daf8aac41"
+  },
+  {
+   "date": "2027-01-15",
    "title": "Seth David's R&Bass Tour w/ Jason Leech",
    "venue": "Walter Studios",
    "city": "Phoenix",
@@ -2030,6 +2047,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://wl.eventim.us/event/seth-davids-randbass-tour-w-jason-leech-at-walter-studios/695846?afflky=WalterStudios"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Tal Fussman",
+   "venue": "Roosevelt",
+   "city": "Phoenix",
+   "genre": "house",
+   "sub": "House / Tech House",
+   "scale": "club",
+   "price": "9pm-2am · $12.59 · 21+",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://www.tixr.com/groups/roosevelt/events/tal-fussman-220023"
   },
   {
    "date": "2027-01-15",
@@ -2352,6 +2383,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pavlo-tickets/green-valley-arizona-community-performance-art-center-2027-01-16-7-pm/concert/18855864"
+  },
+  {
+   "date": "2027-01-16",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/L2ffe41d54e5"
   },
   {
    "date": "2027-01-16",
@@ -3083,6 +3128,20 @@
   },
   {
    "date": "2027-01-21",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Scc31c9e901c"
+  },
+  {
+   "date": "2027-01-21",
    "title": "Trio da Paz",
    "venue": "MIM Music Theater",
    "city": "Phoenix",
@@ -3363,6 +3422,20 @@
   },
   {
    "date": "2027-01-22",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/wcb6fc3e8b4e"
+  },
+  {
+   "date": "2027-01-22",
    "title": "Rock en Español 90s Legends by Rastas Retro",
    "venue": "Plaza Stage",
    "city": "Tucson",
@@ -3374,6 +3447,20 @@
    "cta": "Get Tickets",
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/je2802a759c5"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Xc4324556adb"
   },
   {
    "date": "2027-01-22",
@@ -3695,6 +3782,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pancho-barraza-tickets/glendale-arizona-desert-diamond-arena-2027-01-23-8-pm/concert/18723853"
+  },
+  {
+   "date": "2027-01-23",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Zc070ecbdce7"
   },
   {
    "date": "2027-01-23",
@@ -4132,6 +4233,20 @@
   },
   {
    "date": "2027-01-28",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/tb4fde841ac2"
+  },
+  {
+   "date": "2027-01-28",
    "title": "The Sways",
    "venue": "Club Congress",
    "city": "Tucson",
@@ -4339,6 +4454,34 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://posh.vip/e/nightshift-rzrkt-12927"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/De1c9cdba087"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/i99063e6f8be"
   },
   {
    "date": "2027-01-29",
@@ -4605,6 +4748,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/merkules/"
+  },
+  {
+   "date": "2027-01-30",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Qc81fc8f9e7b"
   },
   {
    "date": "2027-01-30",
@@ -5139,6 +5296,20 @@
    "link": "https://www.crescentphx.com/tm-event/city-of-the-sun/"
   },
   {
+   "date": "2027-02-04",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/ta7da0cddfd1"
+  },
+  {
    "date": "2027-02-05",
    "title": "Bianca Del Rio",
    "venue": "Orpheum Theatre - Phoenix",
@@ -5347,6 +5518,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/puuluup/"
+  },
+  {
+   "date": "2027-02-05",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Vaf8aef85031"
   },
   {
    "date": "2027-02-05",
@@ -5616,6 +5801,20 @@
   },
   {
    "date": "2027-02-06",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Ce9b243ec227"
+  },
+  {
+   "date": "2027-02-06",
    "title": "Montana 700",
    "venue": "The Rosetta Room",
    "city": "Mesa",
@@ -5627,6 +5826,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/montana-700-tickets/mesa-arizona-the-rosetta-room-2027-02-06-8-pm/concert/18989737"
+  },
+  {
+   "date": "2027-02-06",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/obc222f5598d"
   },
   {
    "date": "2027-02-06",
@@ -6008,6 +6221,20 @@
   },
   {
    "date": "2027-02-11",
+   "title": "Apres Par-Tee X Mayan Warrior 2027",
+   "venue": "Grass Clippings Rolling Hills",
+   "city": "Tempe",
+   "genre": "house",
+   "sub": "Progressive House / Playa Tech",
+   "scale": "club",
+   "price": "5pm-11pm · $70 · 21+ · Amore World, Ragettes International",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "19hz",
+   "link": "https://dice.fm/partner/tickets/event/ekoo2o-aprs-par-tee-x-mayan-warrior-2027-11th-feb-grass-clippings-rolling-hills-tempe-tickets"
+  },
+  {
+   "date": "2027-02-11",
    "title": "Coey Redd",
    "venue": "The Rebel Lounge - Phoenix",
    "city": "Phoenix",
@@ -6117,6 +6344,20 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://www.tixr.com/groups/rhg/events/ship-wrek-219193"
+  },
+  {
+   "date": "2027-02-11",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Gdb248171501"
   },
   {
    "date": "2027-02-11",
@@ -6341,6 +6582,34 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/revisiting-creedence/"
+  },
+  {
+   "date": "2027-02-12",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/A1ad739d4e0d"
+  },
+  {
+   "date": "2027-02-12",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/I995f0932eca"
   },
   {
    "date": "2027-02-12",
@@ -6610,6 +6879,20 @@
   },
   {
    "date": "2027-02-13",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/H94b42de3375"
+  },
+  {
+   "date": "2027-02-13",
    "title": "Luh Kel",
    "venue": "Valley Bar",
    "city": "Phoenix",
@@ -6621,6 +6904,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/luh-kel/"
+  },
+  {
+   "date": "2027-02-13",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/N895e72211ba"
   },
   {
    "date": "2027-02-13",
@@ -6988,6 +7285,20 @@
   },
   {
    "date": "2027-02-18",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/D0e23b712c4c"
+  },
+  {
+   "date": "2027-02-18",
    "title": "The Moth: Love Hurts",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -7240,6 +7551,20 @@
   },
   {
    "date": "2027-02-19",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/zeb6c4622582"
+  },
+  {
+   "date": "2027-02-19",
    "title": "Robin Spielberg",
    "venue": "Centennial Hall - AZ",
    "city": "Tucson",
@@ -7251,6 +7576,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/robin-spielberg-tickets/tucson-arizona-centennial-hall-az-2027-02-19-7-30-pm/concert/18803134"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Le96a2b3d319"
   },
   {
    "date": "2027-02-19",
@@ -7450,6 +7789,20 @@
   },
   {
    "date": "2027-02-20",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/heb19a796d5f"
+  },
+  {
+   "date": "2027-02-20",
    "title": "Micheal Dease",
    "venue": "The Century Room",
    "city": "Tucson",
@@ -7489,6 +7842,34 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://www.ticketweb.com/event/id/15068463"
+  },
+  {
+   "date": "2027-02-20",
+   "title": "PFR",
+   "venue": "Last Exit Live",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "Rock",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/pfr-tickets/phoenix-arizona-last-exit-live-2027-02-20-8-pm/concert/19138918"
+  },
+  {
+   "date": "2027-02-20",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/S222f7423c60"
   },
   {
    "date": "2027-02-20",
@@ -7996,6 +8377,20 @@
   },
   {
    "date": "2027-02-25",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/ze641ab8898f"
+  },
+  {
+   "date": "2027-02-25",
    "title": "Tophouse",
    "venue": "Walter Studios",
    "city": "Phoenix",
@@ -8136,6 +8531,34 @@
   },
   {
    "date": "2027-02-26",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/o05874b7e663"
+  },
+  {
+   "date": "2027-02-26",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/x3fd5d8d4d45"
+  },
+  {
+   "date": "2027-02-26",
    "title": "Sam Bush",
    "venue": "Virginia G. Piper Theater",
    "city": "Scottsdale",
@@ -8189,6 +8612,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/anna-shoemaker-the-back-to-pennsylvania-tour/"
+  },
+  {
+   "date": "2027-02-27",
+   "title": "Beyond 30: 80s & 90s Over 30’s Daytime Clubbing",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/od826cd1b245"
   },
   {
    "date": "2027-02-27",
@@ -8315,6 +8752,34 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/joan-osborne/"
+  },
+  {
+   "date": "2027-02-27",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/o5283c76c495"
+  },
+  {
+   "date": "2027-02-27",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/B5817b3b38ea"
   },
   {
    "date": "2027-02-27",
@@ -8947,6 +9412,20 @@
    "link": "https://seatgeek.com/take-it-to-the-limit-the-ultimate-eagles-tribute-tickets/tucson-arizona-fox-tucson-theatre-2027-03-04-7-pm/concert/18665571"
   },
   {
+   "date": "2027-03-04",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/rf081ac474ab"
+  },
+  {
    "date": "2027-03-05",
    "title": "49 Winchester with Kenny Whitmire",
    "venue": "Rialto Theatre",
@@ -9085,6 +9564,34 @@
    "cta": "Get Tickets",
    "source": "19hz",
    "link": "https://www.tixr.com/groups/m3f/events/m3f-music-festival-2027-190489"
+  },
+  {
+   "date": "2027-03-05",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Ffa863959a29"
+  },
+  {
+   "date": "2027-03-05",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/i0f88d0d2bef"
   },
   {
    "date": "2027-03-05",
@@ -9228,6 +9735,20 @@
   },
   {
    "date": "2027-03-06",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Ka2f69ddc631"
+  },
+  {
+   "date": "2027-03-06",
    "title": "Mark Chesnutt",
    "venue": "We-Ko-Pa Casino Resort",
    "city": "Fort McDowell",
@@ -9281,6 +9802,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pat-barrett-tickets/mesa-arizona-red-mountain-community-church-2027-03-06-7-pm/concert/18730683"
+  },
+  {
+   "date": "2027-03-06",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/gb5d3ce34dcd"
   },
   {
    "date": "2027-03-06",
@@ -9774,6 +10309,20 @@
   },
   {
    "date": "2027-03-11",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/a72b2e197dc3"
+  },
+  {
+   "date": "2027-03-11",
    "title": "The Buena Vista Orchestra",
    "venue": "Scottsdale Center For The Performing Arts",
    "city": "Scottsdale",
@@ -9914,6 +10463,34 @@
   },
   {
    "date": "2027-03-12",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/p214f565cb35"
+  },
+  {
+   "date": "2027-03-12",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Lffe98dae110"
+  },
+  {
+   "date": "2027-03-12",
    "title": "Southall",
    "venue": "Crescent Ballroom",
    "city": "Phoenix",
@@ -10023,6 +10600,34 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/ken-koshio-tickets/scottsdale-arizona-asu-kerr-cultural-center-2027-03-13-7-30-pm/concert/18357966"
+  },
+  {
+   "date": "2027-03-13",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/zf4abf0f15fa"
+  },
+  {
+   "date": "2027-03-13",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/g1207412a8eb"
   },
   {
    "date": "2027-03-13",
@@ -10502,6 +11107,20 @@
   },
   {
    "date": "2027-03-18",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/C90c02aea62a"
+  },
+  {
+   "date": "2027-03-18",
    "title": "The Black Jacket Symphony",
    "venue": "Mesa Arts Center - Ikeda Theater",
    "city": "Mesa",
@@ -10670,6 +11289,34 @@
   },
   {
    "date": "2027-03-19",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/Necf35ef137d"
+  },
+  {
+   "date": "2027-03-19",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/Mf7d9383818c"
+  },
+  {
+   "date": "2027-03-19",
    "title": "The Interrupters w/ Mainliners",
    "venue": "Marquee Theatre",
    "city": "Tempe",
@@ -10807,6 +11454,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/out-of-the-park-music-fest-tickets/surprise-arizona-mark-coronado-park-2027-03-20-4-pm/music-festival/18982856"
+  },
+  {
+   "date": "2027-03-20",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/bb0baf2a1583"
   },
   {
    "date": "2027-03-20",
@@ -11314,6 +11975,20 @@
   },
   {
    "date": "2027-03-25",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/ea6537881fde"
+  },
+  {
+   "date": "2027-03-25",
    "title": "The Braymores",
    "venue": "Linger Longer Lounge",
    "city": "Phoenix",
@@ -11426,6 +12101,20 @@
   },
   {
    "date": "2027-03-26",
+   "title": "RITMO con DJ OSMAN",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/D1ff77448e52"
+  },
+  {
+   "date": "2027-03-26",
    "title": "The Kruger Brothers",
    "venue": "MIM Music Theater",
    "city": "Phoenix",
@@ -11451,6 +12140,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/la-vation-u2-tribute-tickets/scottsdale-arizona-casino-arizona-2027-03-27-7-30-pm/concert/19099028"
+  },
+  {
+   "date": "2027-03-27",
+   "title": "Late Night w/ Sounds by Posi",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/p0ea9e01bda5"
   },
   {
    "date": "2027-03-27",
@@ -11493,6 +12196,20 @@
    "cta": "Get Tickets",
    "source": "MIM",
    "link": "https://mim.org/events/mohini-dey/"
+  },
+  {
+   "date": "2027-03-27",
+   "title": "Phenomena w/ Walters the Don!",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/L05fb82ef85d"
   },
   {
    "date": "2027-03-27",
@@ -16533,6 +17250,20 @@
    "cta": "Get Tickets",
    "source": "SeatGeek",
    "link": "https://seatgeek.com/pickin-in-the-pines-tickets/flagstaff-arizona-pepsi-amphitheater-2027-09-19-1-pm/music-festival/19078042"
+  },
+  {
+   "date": "2027-09-23",
+   "title": "Caifanes",
+   "venue": "Gila River Hotels & Casinos - Wild Horse Pass",
+   "city": "Chandler",
+   "genre": "world",
+   "sub": "Rock / Latin",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/caifanes-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2027-09-23-3-30-am/concert/19138471"
   },
   {
    "date": "2027-09-23",
