@@ -15,7 +15,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/bunt-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-31-9-pm/concert/18853656",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -33,7 +33,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/decadence-arizona-tickets/avondale-arizona-phoenix-raceway-2026-12-31-6-pm/music-festival/18482872",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -51,13 +51,14 @@
    "source": "19hz",
    "link": "https://www.eventbrite.com/e/2004618468803",
    "details": {
-    "url": "https://www.eventbrite.com/e/down-low-nye-masquerade-ball-iii-phoenix-az-tickets-2004618468803",
+    "url": "https://www.eventbrite.com/e/down-low-nye-masquerade-ball-iv-phoenix-az-tickets-2004618468803",
     "official": true,
-    "status": "Sold out",
     "ends": "3:00 AM",
     "listed": "7:00 PM",
+    "ages": "18+",
+    "minAge": 18,
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "goIf": "Go if you're in the mood for house — it runs later than anything else in Phoenix on Thursday."
    }
   },
@@ -75,7 +76,7 @@
    "source": "The Van Buren",
    "link": "https://www.ticketmaster.com/emo-nite-at-phoenix-arizona-phoenix-arizona-12-31-2026/event/19006566DBA98596",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "page unavailable"
    }
   },
@@ -93,7 +94,7 @@
    "source": "19hz",
    "link": "https://app.promotix.com/events/details/Euphoria-Presents--Slang-Dogs-NYE--27-tickets",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "artist not found on page"
    }
   },
@@ -111,7 +112,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/fayuca-tickets/tempe-arizona-yucca-tap-room-2026-12-31-8-pm/concert/18730595",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -129,7 +130,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/house-party-rave-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-31-10-pm/concert/18666338",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -151,7 +152,7 @@
     "official": true,
     "listed": "6:00 PM",
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "goIf": "Go if you're in the mood for pop — it's the only pop show in Phoenix on Thursday."
    }
   },
@@ -169,7 +170,7 @@
    "source": "19hz",
    "link": "https://tixr.com/e/217959",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "page unavailable"
    }
   },
@@ -189,28 +190,14 @@
    "details": {
     "url": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse",
     "official": true,
+    "status": "Sold out",
     "ends": "2:30 AM",
     "listed": "9:00 PM",
-    "price": {
-     "min": 71.41,
-     "text": "$71.41"
-    },
     "ages": "21+",
     "minAge": 21,
-    "lineup": [
-     {
-      "name": "Mindchatter"
-     },
-     {
-      "name": "Jocy"
-     },
-     {
-      "name": "Peter Blick"
-     }
-    ],
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00",
-    "goIf": "Go if you're in the mood for downtempo house — it runs later than anything else in Phoenix on Thursday. Jocy and Peter Blick are on the bill too."
+    "tried": "2026-12-31T21:04-07:00",
+    "goIf": "Go if you're in the mood for downtempo house — it runs later than anything else in Phoenix on Thursday."
    }
   },
   {
@@ -227,7 +214,7 @@
    "source": "Phoenix New Times",
    "link": "https://rhythmroom.com",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -245,7 +232,7 @@
    "source": "The Century Room",
    "link": "https://link.dice.fm/H2f9eb720383",
    "details": {
-    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1667273289385543881&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1667395410024760832&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
     "official": true,
     "doors": "6:00 PM",
     "show": "6:30 PM",
@@ -254,7 +241,7 @@
      "text": "$42.06"
     },
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "tried": "2026-12-31T21:04-07:00"
    }
   },
   {
@@ -274,7 +261,7 @@
     "url": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
     "official": true,
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "goIf": "Go if you're in the mood for progressive house."
    }
   },
@@ -324,7 +311,7 @@
      }
     ],
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "tried": "2026-12-31T21:04-07:00"
    }
   },
   {
@@ -341,7 +328,7 @@
    "source": "19hz",
    "link": "https://frakturedphoenix.com/l/nye-2026-fb-event",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "venue 'Location TBA' not found on page"
    }
   },
@@ -359,7 +346,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/the-allman-betts-band-tickets/tucson-arizona-fox-tucson-theatre-2026-12-31-8-pm/concert/18843917",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -405,7 +392,7 @@
      }
     ],
     "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "tried": "2026-12-31T21:04-07:00"
    }
   },
   {
@@ -422,7 +409,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/yachtley-crew-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-31-9-pm/concert/18931363",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2026-12-31T21:04-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
