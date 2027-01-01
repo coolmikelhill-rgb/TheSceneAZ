@@ -1,418 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
-  {
-   "date": "2026-12-31",
-   "title": "Bunt. (21+)",
-   "venue": "Maya Day & Nightclub",
-   "city": "Scottsdale",
-   "genre": "house",
-   "sub": "Electronic",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/bunt-tickets/scottsdale-arizona-maya-day-nightclub-2026-12-31-9-pm/concert/18853656",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Decadence Arizona - Day 2 (18+)",
-   "venue": "Phoenix Raceway",
-   "city": "Avondale",
-   "genre": "techno",
-   "sub": "Electronic / Techno",
-   "scale": "arena",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/decadence-arizona-tickets/avondale-arizona-phoenix-raceway-2026-12-31-6-pm/music-festival/18482872",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Down Low - NYE Masquerade Ball III",
-   "venue": "Location TBA",
-   "city": "Phoenix",
-   "genre": "house",
-   "sub": "House / Techno",
-   "scale": "warehouse",
-   "price": "7pm-3am · $34+ · All ages · Down Low Events, Badkitti, DJ DOLLZ",
-   "type": "community",
-   "cta": "Event Page",
-   "source": "19hz",
-   "link": "https://www.eventbrite.com/e/2004618468803",
-   "details": {
-    "url": "https://www.eventbrite.com/e/down-low-nye-masquerade-ball-iv-phoenix-az-tickets-2004618468803",
-    "official": true,
-    "ends": "3:00 AM",
-    "listed": "7:00 PM",
-    "ages": "18+",
-    "minAge": 18,
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00",
-    "goIf": "Go if you're in the mood for house — it runs later than anything else in Phoenix on Thursday."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Emo Nite at PHOENIX, ARIZONA",
-   "venue": "The Van Buren",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Van Buren",
-   "link": "https://www.ticketmaster.com/emo-nite-at-phoenix-arizona-phoenix-arizona-12-31-2026/event/19006566DBA98596",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "page unavailable"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Euphoria Presents: Slang Dogs Nye '27 Countdown",
-   "venue": "555 W Middle Verde Rd",
-   "city": "Phoenix",
-   "genre": "dnb",
-   "sub": "Drum And Bass / Dubstep",
-   "scale": "club",
-   "price": "8pm-1am · $27+",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "19hz",
-   "link": "https://app.promotix.com/events/details/Euphoria-Presents--Slang-Dogs-NYE--27-tickets",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "artist not found on page"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Fayuca",
-   "venue": "Yucca Tap Room",
-   "city": "Tempe",
-   "genre": "world",
-   "sub": "Reggae",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/fayuca-tickets/tempe-arizona-yucca-tap-room-2026-12-31-8-pm/concert/18730595",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "House Party Rave",
-   "venue": "Marquee Theatre - Tempe, AZ",
-   "city": "Tempe",
-   "genre": "house",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/house-party-rave-tickets/tempe-arizona-marquee-theatre-tempe-az-2026-12-31-10-pm/concert/18666338",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Jim Brickman",
-   "venue": "MIM Music Theater",
-   "city": "Phoenix",
-   "genre": "pop",
-   "sub": "Pop",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "MIM",
-   "link": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/",
-   "details": {
-    "url": "https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/1/",
-    "official": true,
-    "listed": "6:00 PM",
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00",
-    "goIf": "Go if you're in the mood for pop — it's the only pop show in Phoenix on Thursday."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Kyle Walker",
-   "venue": "The Roosevelt",
-   "city": "Phoenix",
-   "genre": "house",
-   "sub": "House",
-   "scale": "club",
-   "price": "8pm · Relentless Beats",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "19hz",
-   "link": "https://tixr.com/e/217959",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "page unavailable"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "New Year's Eve: Mindchatter (DJ Set)",
-   "venue": "Walter Where?House",
-   "city": "Phoenix",
-   "genre": "house",
-   "sub": "Downtempo House",
-   "scale": "club",
-   "price": "$46.47-67.15 · 21+",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "19hz",
-   "link": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse",
-   "details": {
-    "url": "https://wl.eventim.us/event/new-years-eve-mindchatter-dj-set-at-walter-wherehouse/706863?afflky=WalterWhereHouse",
-    "official": true,
-    "status": "Sold out",
-    "ends": "2:30 AM",
-    "listed": "9:00 PM",
-    "ages": "21+",
-    "minAge": 21,
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00",
-    "goIf": "Go if you're in the mood for downtempo house — it runs later than anything else in Phoenix on Thursday."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "New Year's Eve w/ Jimi \"Primetime\" Smith, Bob Corritore, Carla Denise",
-   "venue": "Rhythm Room",
-   "city": "Phoenix",
-   "genre": "blues",
-   "sub": "Chicago Blues",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Event Info",
-   "source": "Phoenix New Times",
-   "link": "https://rhythmroom.com",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "New Years Eve | Uma Noite no Rio",
-   "venue": "The Century Room",
-   "city": "Tucson",
-   "genre": "jazz",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "The Century Room",
-   "link": "https://link.dice.fm/H2f9eb720383",
-   "details": {
-    "url": "https://dice.fm/event/dky29e-new-years-eve-uma-noite-no-rio-31st-dec-the-century-room-tucson-tickets?_branch_match_id=1667395410024760832&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcwSrNMTTI3MjC2MLavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4EtS3OwAAAA%3D%3D",
-    "official": true,
-    "doors": "6:00 PM",
-    "show": "6:30 PM",
-    "price": {
-     "min": 42.06,
-     "text": "$42.06"
-    },
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Nora En Pure",
-   "venue": "Grass Clippings Rolling Hills",
-   "city": "Tempe",
-   "genre": "house",
-   "sub": "Progressive House",
-   "scale": "club",
-   "price": "6pm-1am · $59",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "19hz",
-   "link": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
-   "details": {
-    "url": "https://dice.fm/event/nyl2rl-purified-nye-phoenix-31st-dec-grass-clippings-rolling-hills-tempe-tickets",
-    "official": true,
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00",
-    "goIf": "Go if you're in the mood for progressive house."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Playboy Manbaby",
-   "venue": "Crescent Ballroom",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/playboy-manbaby-tickets/phoenix-arizona-crescent-ballroom-2026-12-31-7-30-pm/concert/18990940",
-   "details": {
-    "url": "https://www.crescentphx.com/tm-event/new-years-eve-2027-with-playboy-manbaby-and-friends/",
-    "official": true,
-    "doors": "7:00 PM",
-    "show": "7:30 PM",
-    "price": {
-     "min": 25.0,
-     "text": "$25 adv · $30 door",
-     "fees": "+ fees"
-    },
-    "ages": "21+",
-    "minAge": 21,
-    "lineup": [
-     {
-      "name": "Playboy Manbaby"
-     },
-     {
-      "name": "Treasure Mammal"
-     },
-     {
-      "name": "Diva Bleach"
-     },
-     {
-      "name": "Sundressed"
-     },
-     {
-      "name": "Spaceman Bob"
-     },
-     {
-      "name": "Bethany Home"
-     }
-    ],
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Reset",
-   "venue": "Location TBA",
-   "city": "Phoenix",
-   "genre": "dnb",
-   "sub": "Breaks / Dnb",
-   "scale": "warehouse",
-   "price": "10pm · 21+ · Fraktured Phoenix",
-   "type": "community",
-   "cta": "Event Page",
-   "source": "19hz",
-   "link": "https://frakturedphoenix.com/l/nye-2026-fb-event",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "venue 'Location TBA' not found on page"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "The Allman Betts Band",
-   "venue": "Fox Tucson Theatre",
-   "city": "Tucson",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/the-allman-betts-band-tickets/tucson-arizona-fox-tucson-theatre-2026-12-31-8-pm/concert/18843917",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Valley Bar'S 5Th Annual Nye Block Party!",
-   "venue": "Valley Bar",
-   "city": "Phoenix",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "8:00 PM",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/valley-bars-5th-annual-nye-block-party/",
-   "details": {
-    "url": "https://www.valleybarphx.com/tm-event/valley-bars-5th-annual-nye-block-party/",
-    "official": true,
-    "listed": "8:00 PM",
-    "price": {
-     "min": 35.0,
-     "text": "$35"
-    },
-    "ages": "21+",
-    "minAge": 21,
-    "lineup": [
-     {
-      "name": "NYE Block Party"
-     },
-     {
-      "name": "Dj Pootiecat"
-     },
-     {
-      "name": "Dj Acronym"
-     },
-     {
-      "name": "EarthSurfaceOpen",
-      "about": "a Phoenix based DJ"
-     },
-     {
-      "name": "DJ Soy.Reco"
-     }
-    ],
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T21:04-07:00"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Yachtley Crew",
-   "venue": "Gila River Hotels & Casinos - Wild Horse Pass",
-   "city": "Chandler",
-   "genre": "rock",
-   "sub": "",
-   "scale": "club",
-   "price": "See listing",
-   "type": "verified",
-   "cta": "Get Tickets",
-   "source": "SeatGeek",
-   "link": "https://seatgeek.com/yachtley-crew-tickets/chandler-arizona-gila-river-hotels-casinos-wild-horse-pass-2026-12-31-9-pm/concert/18931363",
-   "details": {
-    "tried": "2026-12-31T21:04-07:00",
-    "note": "only a resale or homepage link, and no venue event page found"
-   }
-  },
   {
    "date": "2027-01-01",
    "title": "Late Night w/ Sounds by Posi",
@@ -427,11 +15,11 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/xe575f267121",
    "details": {
-    "url": "https://dice.fm/event/vv392l-late-night-w-sounds-by-posi-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667273307767650124&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a9INTU3TTMyMzc0MrSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4uLJ0OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/vv392l-late-night-w-sounds-by-posi-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667636330703623385&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a9INTU3TTMyMzc0MrSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD4uLJ0OwAAAA%3D%3D",
     "official": true,
     "status": "Canceled",
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
    }
   },
   {
@@ -448,7 +36,7 @@
    "source": "Plaza Stage",
    "link": "https://link.dice.fm/wbc452cc2ad3",
    "details": {
-    "url": "https://dice.fm/event/ekorx6-ritmo-con-dj-osman-1st-jan-hotel-congress-plaza-tucson-tickets?_branch_match_id=1667273327292138228&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9PSjYxNUpONkpMMbavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDk5iV8OwAAAA%3D%3D",
+    "url": "https://dice.fm/event/ekorx6-ritmo-con-dj-osman-1st-jan-hotel-congress-plaza-tucson-tickets?_branch_match_id=1667636351768834957&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9PSjYxNUpONkpMMbavK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDk5iV8OwAAAA%3D%3D",
     "official": true,
     "ends": "2:00 AM",
     "listed": "10:00 PM",
@@ -457,8 +45,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
    }
   },
   {
@@ -475,7 +63,7 @@
    "source": "Club Congress",
    "link": "https://link.dice.fm/W78e40fc3419",
    "details": {
-    "url": "https://dice.fm/event/okev7m-room-service-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667273345117318231&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q83t0g1MUhLNjYxtLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDJ%2FavuOwAAAA%3D%3D",
+    "url": "https://dice.fm/event/okev7m-room-service-1st-jan-club-congress-tucson-tickets?_branch_match_id=1667636375288076007&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q83t0g1MUhLNjYxtLSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDJ%2FavuOwAAAA%3D%3D",
     "official": true,
     "ends": "2:00 AM",
     "listed": "10:00 PM",
@@ -484,8 +72,8 @@
     },
     "ages": "21+",
     "minAge": 21,
-    "checked": "2026-12-31",
-    "tried": "2026-12-31T12:59-07:00"
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
    }
   },
   {
@@ -502,7 +90,7 @@
    "source": "19hz",
    "link": "https://www.tixr.com/groups/roosevelt/events/will-clarke-216796",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2027-01-01T13:01-07:00",
     "note": "page unavailable"
    }
   },
@@ -520,7 +108,7 @@
    "source": "SeatGeek",
    "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-01-7-30-pm/concert/18758982",
    "details": {
-    "tried": "2026-12-31T12:59-07:00",
+    "tried": "2027-01-01T13:01-07:00",
     "note": "only a resale or homepage link, and no venue event page found"
    }
   },
@@ -536,7 +124,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-jme-lee-2/"
+   "link": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-jme-lee-2/",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "date not confirmed on page"
+   }
   },
   {
    "date": "2027-01-02",
@@ -550,7 +142,14 @@
    "type": "verified",
    "cta": "Event Info",
    "source": "Songkick",
-   "link": "https://www.songkick.com/concerts/43423474-atomic-punks-at-marquee-theatre"
+   "link": "https://www.songkick.com/concerts/43423474-atomic-punks-at-marquee-theatre",
+   "details": {
+    "url": "https://www.songkick.com/concerts/43423474-atomic-punks-at-marquee-theatre",
+    "official": false,
+    "listed": "6:30 PM",
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
+   }
   },
   {
    "date": "2027-01-02",
@@ -564,7 +163,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/beatles-vs-stones-tribute-tickets/somerton-arizona-cocopah-casino-2027-01-02-8-pm/concert/18854477"
+   "link": "https://seatgeek.com/beatles-vs-stones-tribute-tickets/somerton-arizona-cocopah-casino-2027-01-02-8-pm/concert/18854477",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-02",
@@ -578,7 +181,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/candlelight-tribute-to-queen-and-the-beatles-tickets/phoenix-arizona-phoenix-art-museum-2027-01-02-6-30-pm/concert/18863668"
+   "link": "https://seatgeek.com/candlelight-tribute-to-queen-and-the-beatles-tickets/phoenix-arizona-phoenix-art-museum-2027-01-02-6-30-pm/concert/18863668",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-02",
@@ -592,7 +199,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Valley Bar",
-   "link": "https://www.valleybarphx.com/tm-event/earthsurfaceopen-soul-reggae-house-amapiano-dancehall/"
+   "link": "https://www.valleybarphx.com/tm-event/earthsurfaceopen-soul-reggae-house-amapiano-dancehall/",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "date not confirmed on page"
+   }
   },
   {
    "date": "2027-01-02",
@@ -606,7 +217,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/emo-night-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-01-02-9-pm/concert/18997220"
+   "link": "https://seatgeek.com/emo-night-tickets/phoenix-arizona-the-rebel-lounge-phoenix-2027-01-02-9-pm/concert/18997220",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-02",
@@ -620,7 +235,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/Sc35d9a8f24a"
+   "link": "https://link.dice.fm/Sc35d9a8f24a",
+   "details": {
+    "url": "https://dice.fm/event/5w3xo8-late-night-with-kenji-lancaster-quintet-2nd-jan-the-century-room-tucson-tickets?_branch_match_id=1667636467005861570&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9ONjZNsUy0SDMySbSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAj%2B9OMOwAAAA%3D%3D",
+    "official": true,
+    "show": "10:30 PM",
+    "price": {
+     "min": 5.0,
+     "text": "$5–10"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
+   }
   },
   {
    "date": "2027-01-02",
@@ -634,7 +262,30 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://wl.eventim.us/event/mindchatter-dj-set/706845?afflky=LaRosaTucson"
+   "link": "https://wl.eventim.us/event/mindchatter-dj-set/706845?afflky=LaRosaTucson",
+   "details": {
+    "url": "https://wl.eventim.us/event/mindchatter-dj-set/706845?afflky=LaRosaTucson",
+    "official": true,
+    "listed": "8:00 PM",
+    "price": {
+     "min": 37.06,
+     "text": "$37.06"
+    },
+    "lineup": [
+     {
+      "name": "Mindchatter"
+     },
+     {
+      "name": "Jocy"
+     },
+     {
+      "name": "Peter Blick"
+     }
+    ],
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00",
+    "goIf": "Go if you're in the mood for downtempo house — it's the only house show in Tucson on Saturday. Jocy and Peter Blick are on the bill too."
+   }
   },
   {
    "date": "2027-01-02",
@@ -648,7 +299,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://posh.vip/e/nxsty-popup-event-free"
+   "link": "https://posh.vip/e/nxsty-popup-event-free",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2027-01-02",
@@ -662,7 +317,20 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "Club Congress",
-   "link": "https://link.dice.fm/y57cbbde10df"
+   "link": "https://link.dice.fm/y57cbbde10df",
+   "details": {
+    "url": "https://dice.fm/event/dlkqoo-phenomena-w-walters-the-don-2nd-jan-club-congress-tucson-tickets?_branch_match_id=1667636485400983019&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a80NU9OSkpJNTRISbOvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBDSiPpOwAAAA%3D%3D",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "10:00 PM",
+    "free": {
+     "condition": ""
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00"
+   }
   },
   {
    "date": "2027-01-02",
@@ -676,7 +344,23 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "The Century Room",
-   "link": "https://link.dice.fm/oe71246d41e5"
+   "link": "https://link.dice.fm/oe71246d41e5",
+   "details": {
+    "url": "https://dice.fm/event/x9vlge-straight-up-feat-nick-hempton-the-music-of-wes-montgomery-2nd-jan-the-century-room-tucson-tickets?_branch_match_id=1667636505818460059&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9PNTc0MjFLMTFMNbWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQD5oZqqOwAAAA%3D%3D",
+    "official": true,
+    "listed": "6:30 PM",
+    "price": {
+     "min": 25.0,
+     "text": "$25–35",
+     "fees": "+ fees"
+    },
+    "ages": "16+",
+    "minAge": 16,
+    "about": "a guitar trio",
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00",
+    "goIf": "Go if you want to catch a guitar trio — it's the earliest start in Tucson on Saturday."
+   }
   },
   {
    "date": "2027-01-02",
@@ -690,7 +374,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://shotgun.live/en/events/techno-snobs-presents-ddan-function"
+   "link": "https://shotgun.live/en/events/techno-snobs-presents-ddan-function",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "page unavailable"
+   }
   },
   {
    "date": "2027-01-02",
@@ -704,7 +392,30 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "19hz",
-   "link": "https://wl.eventim.us/event/work-shdw-and-selective-response-at-walter-studios/709052?afflky=WalterStudios"
+   "link": "https://wl.eventim.us/event/work-shdw-and-selective-response-at-walter-studios/709052?afflky=WalterStudios",
+   "details": {
+    "url": "https://wl.eventim.us/event/work-shdw-and-selective-response-at-walter-studios/709052?afflky=WalterStudios",
+    "official": true,
+    "ends": "2:00 AM",
+    "listed": "9:00 PM",
+    "price": {
+     "min": 27.94,
+     "text": "$27.94"
+    },
+    "ages": "21+",
+    "minAge": 21,
+    "lineup": [
+     {
+      "name": "Shdw"
+     },
+     {
+      "name": "Selective Response"
+     }
+    ],
+    "checked": "2027-01-01",
+    "tried": "2027-01-01T13:01-07:00",
+    "goIf": "Go if you're in the mood for techno — it's the only techno show in Phoenix on Saturday. Selective Response is on the bill too."
+   }
   },
   {
    "date": "2027-01-02",
@@ -718,7 +429,11 @@
    "type": "verified",
    "cta": "Get Tickets",
    "source": "SeatGeek",
-   "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-02-7-30-pm/concert/18758981"
+   "link": "https://seatgeek.com/yachtzilla-tickets/scottsdale-arizona-casino-arizona-2027-01-02-7-30-pm/concert/18758981",
+   "details": {
+    "tried": "2027-01-01T13:01-07:00",
+    "note": "only a resale or homepage link, and no venue event page found"
+   }
   },
   {
    "date": "2027-01-03",
@@ -1754,6 +1469,20 @@
    "cta": "Get Tickets",
    "source": "Valley Bar",
    "link": "https://www.valleybarphx.com/tm-event/tara-clerkin-trio/"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Tempo",
+   "venue": "Plaza Stage",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Plaza Stage",
+   "link": "https://link.dice.fm/S13e2a43b828"
   },
   {
    "date": "2027-01-14",
@@ -12102,6 +11831,20 @@
   },
   {
    "date": "2027-03-26",
+   "title": "Room Service",
+   "venue": "Club Congress",
+   "city": "Tucson",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "Club Congress",
+   "link": "https://link.dice.fm/J690daeb7ecd"
+  },
+  {
+   "date": "2027-03-26",
    "title": "The Kruger Brothers",
    "venue": "MIM Music Theater",
    "city": "Phoenix",
@@ -16145,6 +15888,20 @@
    "cta": "Get Tickets",
    "source": "Ravenscroft",
    "link": "https://theravenscroft.com/event/jazzbird-nights-hope-morgan-5/"
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Candlelight - Tribute to Queen and The Beatles",
+   "venue": "Phoenix Art Museum",
+   "city": "Phoenix",
+   "genre": "rock",
+   "sub": "",
+   "scale": "club",
+   "price": "See listing",
+   "type": "verified",
+   "cta": "Get Tickets",
+   "source": "SeatGeek",
+   "link": "https://seatgeek.com/candlelight-tribute-to-queen-and-the-beatles-tickets/phoenix-arizona-phoenix-art-museum-2027-06-12-6-30-pm/concert/19142946"
   },
   {
    "date": "2027-06-12",
